@@ -1,0 +1,16 @@
+[2026-02-10T06:40:18.673Z] [info] http://127.0.0.1:5174/@vite/client:495 [vite] connecting...
+[2026-02-10T06:40:18.696Z] [info] http://127.0.0.1:5174/@vite/client:618 [vite] connected.
+[2026-02-10T06:40:25.220Z] [info] http://127.0.0.1:5174/node_modules/.vite/deps/chunk-USY3PKNG.js?v=dacfab4b:21551 %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+[2026-02-10T06:40:25.400Z] [warn] http://127.0.0.1:5174/node_modules/.vite/deps/chunk-N6WZ6EWO.js?v=dacfab4b:23 Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[2026-02-10T06:40:25.680Z] [warn] node:electron/js2c/renderer_init:2 %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged.
+[2026-02-10T06:40:26.747Z] [info] http://127.0.0.1:5174/node_modules/pdfjs-dist/build/pdf.worker.min.js:22 Warning: Popup annotation has a missing or invalid parent annotation.
+[2026-02-10T06:40:26.747Z] [info] http://127.0.0.1:5174/node_modules/pdfjs-dist/build/pdf.worker.min.js:22 Warning: Popup annotation has a missing or invalid parent annotation.
+[2026-02-10T06:40:28.116Z] [warn] http://127.0.0.1:5174/src/lib/tiles/CanvasPool.ts:75 [CanvasPool] All canvases in use (109/109), creating temporary canvas
+[2026-02-10T06:40:31.698Z] [error] http://127.0.0.1:5174/src/components/PDFViewer/index.tsx:4080 DOCTOR zoom-continuous: failed Error: mid-stream commit: viewport jumped pages (before=46, after=3)

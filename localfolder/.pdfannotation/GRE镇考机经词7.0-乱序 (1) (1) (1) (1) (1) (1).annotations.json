@@ -1,0 +1,99 @@
+{
+  "pdfPath": "/Users/zakk/Documents/yunjian/pdfviewer/localfolder/GRE镇考机经词7.0-乱序 (1) (1) (1) (1) (1) (1).pdf",
+  "updatedAt": 1770666279393,
+  "annotations": {
+    "5": [
+      {
+        "id": "1770457709159-2iz2yqi4g",
+        "pageNumber": 5,
+        "type": "text",
+        "strokes": [],
+        "color": "#111827",
+        "textBox": {
+          "x": 172.9005767803095,
+          "y": 343.6201244931757,
+          "width": 220,
+          "height": 96,
+          "text": "",
+          "style": {
+            "backgroundColor": "#FFFFFF",
+            "textColor": "#111827",
+            "fontFamily": "Nunito",
+            "fontSize": 16,
+            "rounded": true,
+            "framed": true
+          }
+        },
+        "createdAt": 1770457709159,
+        "updatedAt": 1770650031705
+      }
+    ],
+    "6": [
+      {
+        "id": "1770402679194-kjpqkslt0",
+        "pageNumber": 6,
+        "type": "text",
+        "strokes": [],
+        "color": "#111827",
+        "textBox": {
+          "x": 98,
+          "y": 29,
+          "width": 220,
+          "height": 96,
+          "text": "",
+          "style": {
+            "backgroundColor": "#FFFFFF",
+            "textColor": "#111827",
+            "fontFamily": "Nunito",
+            "fontSize": 15,
+            "rounded": true,
+            "framed": true
+          }
+        },
+        "createdAt": 1770402679194,
+        "updatedAt": 1770666161550
+      }
+    ],
+    "14": [
+      {
+        "id": "1770388342569-82wbnpqlf",
+        "pageNumber": 14,
+        "type": "text",
+        "strokes": [],
+        "color": "#111827",
+        "textBox": {
+          "x": 195.51282051282053,
+          "y": 493.9271255060729,
+          "width": 220,
+          "height": 96,
+          "text": "",
+          "style": {
+            "backgroundColor": "#FEF3C7",
+            "textColor": "#111827",
+            "fontFamily": "Nunito",
+            "fontSize": 16,
+            "rounded": false,
+            "framed": false
+          }
+        },
+        "createdAt": 1770388342569,
+        "updatedAt": 1770388366919
+      }
+    ]
+  },
+  "highlights": {
+    "14": [
+      {
+        "x": 213.94411980220985,
+        "y": 502.76934322986955,
+        "width": 28.65895740201867,
+        "height": 11.246063877642825,
+        "color": "#FFFF00",
+        "opacity": 0.4,
+        "thickness": 20,
+        "style": "highlight",
+        "groupId": "1770388323154-qoeypyo5l"
+      }
+    ]
+  }
+}

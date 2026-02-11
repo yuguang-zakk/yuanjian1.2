@@ -1,0 +1,26 @@
+{
+  "scenario": "zoom-continuous",
+  "message": "DOCTOR zoom-continuous: failed Error: mid-stream commit: viewport jumped pages (before=46, after=3)",
+  "traceSet": "default",
+  "traceName": null,
+  "failedAssertionId": "before",
+  "timestamp": "2026-02-10T06:39:18.640Z",
+  "results": [
+    {
+      "scenario": "zoom",
+      "ok": true,
+      "durationMs": 13998,
+      "warnings": [],
+      "marker": "DOCTOR zoom: ok"
+    },
+    {
+      "scenario": "zoom-continuous",
+      "ok": false,
+      "durationMs": 16182,
+      "warnings": [
+        "console errors: 1"
+      ],
+      "marker": "DOCTOR zoom-continuous: failed Error: mid-stream commit: viewport jumped pages (before=46, after=3)"
+    }
+  ]
+}

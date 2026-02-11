@@ -1,0 +1,56 @@
+{
+  "name": "pdfviewer",
+  "version": "1.0.0",
+  "description": "High-performance PDF annotation viewer",
+  "private": true,
+  "bin": "scripts/pdfviewer-cli.cjs",
+  "packageManager": "yarn@4.7.0",
+  "main": "./out/main/index.js",
+  "workspaces": [
+    "vendor/blocksuite/affine/*",
+    "vendor/blocksuite/affine/*/*",
+    "vendor/blocksuite/framework/*"
+  ],
+  "scripts": {
+    "cli": "node scripts/pdfviewer-cli.cjs",
+    "test:zoom-gesture-real": "node scripts/zoom-gesture.real.test.mjs",
+    "analyze:zoom-trace": "node scripts/zoom-trace.analyze.mjs",
+    "test:notebook-index": "node --experimental-strip-types --test scripts/notebook-index.optimization.test.ts",
+    "test:graph-uiux": "node --experimental-strip-types --test scripts/graph-uiux.optimization.test.ts",
+    "bench:notebook-index": "node --experimental-strip-types scripts/notebook-index.bench.ts",
+    "excalidraw:build": "yarn --cwd ../excalidraw-master workspace @excalidraw/excalidraw build:esm",
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "postinstall": "electron-builder install-app-deps && node scripts/patch-blocksuite-icons.js",
+    "patch:blocksuite-icons": "node scripts/patch-blocksuite-icons.js",
+    "build:mac": "npm run build && electron-builder --mac",
+    "build:win": "npm run build && electron-builder --win",
+    "build:linux": "npm run build && electron-builder --linux"
+  },
+  "dependencies": {
+    "@blocksuite/affine": "workspace:*",
+    "@blocksuite/store": "workspace:*",
+    "@excalidraw/excalidraw": "link:../excalidraw-master/packages/excalidraw",
+    "@use-gesture/react": "^10.3.0",
+    "lucide-react": "^0.563.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-pdf": "^7.7.1",
+    "react-window": "^1.8.10",
+    "yjs": "^13.6.18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@types/react-window": "^1.8.8",
+    "@vitejs/plugin-react": "^4.2.1",
+    "electron": "^28.1.3",
+    "electron-builder": "^24.9.1",
+    "electron-vite": "^2.0.0",
+    "sass": "^1.77.8",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12"
+  }
+}

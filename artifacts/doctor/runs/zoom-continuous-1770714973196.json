@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "ok": true,
+    "warnings": []
+  },
+  "report": {
+    "version": "1.0.0",
+    "pid": 68391,
+    "startedAt": 1770714955163,
+    "readyAt": 1770714962952,
+    "security": {
+      "webSecurity": true,
+      "allowRunningInsecureContent": false,
+      "contextIsolation": true,
+      "sandbox": false
+    },
+    "renderer": {
+      "console": [
+        {
+          "level": "info",
+          "message": "[vite] connecting...",
+          "source": "http://127.0.0.1:5173/@vite/client",
+          "line": 495,
+          "timestamp": 1770714956462
+        },
+        {
+          "level": "info",
+          "message": "[vite] connected.",
+          "source": "http://127.0.0.1:5173/@vite/client",
+          "line": 618,
+          "timestamp": 1770714956486
+        },
+        {
+          "level": "info",
+          "message": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+          "source": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-USY3PKNG.js?v=dacfab4b",
+          "line": 21551,
+          "timestamp": 1770714962405
+        },
+        {
+          "level": "warn",
+          "message": "Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.",
+          "source": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-N6WZ6EWO.js?v=dacfab4b",
+          "line": 23,
+          "timestamp": 1770714962593
+        },
+        {
+          "level": "warn",
+          "message": "%cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, consult\nhttps://electronjs.org/docs/tutorial/security.\nThis warning will not show up\nonce the app is packaged.",
+          "source": "node:electron/js2c/renderer_init",
+          "line": 2,
+          "timestamp": 1770714963000
+        },
+        {
+          "level": "info",
+          "message": "DOCTOR zoom-continuous: ok {\"worstVisibleHoleRatio\":0,\"worstMidReleaseFrameDiff\":0,\"worstFinalReleaseFrameDiff\":0,\"worstPostCommitPanHoleRatio\":0,\"driftAtFirstExposedFramePx\":0,\"maxCorrectionAmplitudePx\":0,\"correctionSettleMs\":18.5,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":18.5,\"revealEdgeSamples\":12,\"revealEdgeEvaluatedWindows\":2,\"revealEdgePeakGeometryMismatchPx\":0,\"snapbackDetected\":false,\"worstPostReleaseRightDrift\":0,\"worstPostReleaseRightDriftMs\":0,\"worstPostReleaseGeometryMismatchPx\":0,\"worstPostReleaseGeometryMismatchMs\":0,\"worstPostReleaseSettleMs\":394.1,\"worstAnnotationDriftPx\":0,\"worstAnnotationDriftMs\":0,\"worstAnnotationHiddenMs\":0,\"midReleaseFrameSamples\":12,\"finalReleaseFrameSamples\":13,\"midReleaseFrameSpikeStreak\":0,\"finalReleaseFrameSpikeStreak\":0,\"midReleaseMs\":0.1,\"finalReleaseMs\":0.1}",
+          "source": "http://127.0.0.1:5173/src/components/PDFViewer/debug/useZoomDoctor.ts",
+          "line": 937,
+          "timestamp": 1770714973034
+        }
+      ],
+      "events": [],
+      "network": []
+    },
+    "main": {
+      "events": []
+    }
+  }
+}

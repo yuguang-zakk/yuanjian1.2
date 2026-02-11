@@ -1,0 +1,13 @@
+[2026-02-10T08:16:12.028Z] [info] http://127.0.0.1:5174/@vite/client:495 [vite] connecting...
+[2026-02-10T08:16:12.037Z] [info] http://127.0.0.1:5174/@vite/client:618 [vite] connected.
+[2026-02-10T08:16:18.860Z] [info] http://127.0.0.1:5174/node_modules/.vite/deps/chunk-USY3PKNG.js?v=dacfab4b:21551 %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+[2026-02-10T08:16:19.003Z] [warn] http://127.0.0.1:5174/node_modules/.vite/deps/chunk-N6WZ6EWO.js?v=dacfab4b:23 Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[2026-02-10T08:16:19.248Z] [warn] node:electron/js2c/renderer_init:2 %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged.
+[2026-02-10T08:16:25.398Z] [error] http://127.0.0.1:5174/src/components/PDFViewer/debug/useZoomDoctor.ts:1599 DOCTOR zoom-trace-replay: failed Error: Timed out waiting for slow-pinch-in-out snapshot release

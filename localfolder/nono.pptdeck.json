@@ -1,0 +1,44 @@
+{
+  "id": "a5243952-7f44-42e0-9267-72dcf475c083",
+  "title": "nono",
+  "createdAt": 1770273740943,
+  "updatedAt": 1770303179627,
+  "deckData": {
+    "version": 1,
+    "page": {
+      "width": 960,
+      "height": 540
+    },
+    "slides": [
+      {
+        "id": "3242dfab-a297-486a-b24d-256f69a6c620",
+        "name": "Slide 1",
+        "elements": [
+          {
+            "id": "22998422-53c6-4461-9a8a-618563d35064",
+            "type": "text",
+            "x": 99.51857025294527,
+            "y": 63.43094897782396,
+            "w": 420,
+            "h": 120,
+            "text": "Double-click to edit",
+            "fontSize": 28,
+            "fontFamily": "Calibri",
+            "color": "#111827",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "a1486d65-0744-4790-8a4c-f3364e7990c1",
+        "name": "Slide 2",
+        "elements": []
+      },
+      {
+        "id": "5c5fd4e6-5731-4146-97ff-99bee8de4798",
+        "name": "Slide 3",
+        "elements": []
+      }
+    ]
+  }
+}

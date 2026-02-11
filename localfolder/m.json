@@ -1,0 +1,101 @@
+{
+  "id": "23a8e5ed-fb19-4241-977c-77bb6dab5366",
+  "title": "m",
+  "createdAt": 1770643766781,
+  "updatedAt": 1770645305058,
+  "snapshot": {
+    "type": "page",
+    "meta": {
+      "id": "23a8e5ed-fb19-4241-977c-77bb6dab5366",
+      "title": "m",
+      "createDate": 1770643766860,
+      "tags": []
+    },
+    "blocks": {
+      "type": "block",
+      "id": "Zl6nj0FU8o",
+      "flavour": "affine:page",
+      "version": 2,
+      "props": {
+        "title": {
+          "$blocksuite:internal:text$": true,
+          "delta": [
+            {
+              "insert": "m"
+            }
+          ]
+        }
+      },
+      "children": [
+        {
+          "type": "block",
+          "id": "bSPpG4Kcxd",
+          "flavour": "affine:surface",
+          "version": 5,
+          "props": {
+            "elements": {}
+          },
+          "children": []
+        },
+        {
+          "type": "block",
+          "id": "1R8-OvEIZs",
+          "flavour": "affine:note",
+          "version": 1,
+          "props": {
+            "xywh": "[0, 0, 800, 92]",
+            "background": {
+              "dark": "#252525",
+              "light": "#ffffff"
+            },
+            "index": "a0",
+            "lockedBySelf": false,
+            "hidden": false,
+            "displayMode": "both",
+            "edgeless": {
+              "style": {
+                "borderRadius": 8,
+                "borderSize": 4,
+                "borderStyle": "none",
+                "shadowType": "--affine-note-shadow-box"
+              }
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "IYY4FMIMFE",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": []
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "BNjnHEkHoe",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": []
+                },
+                "collapsed": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "yjsUpdate": null
+}

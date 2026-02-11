@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' data: blob: http: https:; script-src 'unsafe-inline' 'unsafe-eval' blob: http: https:; style-src 'unsafe-inline' http: https:; img-src data: blob: http: https:; font-src data: blob: http: https:; connect-src http: https: ws: wss: blob:; frame-src http: https:; worker-src blob: http: https:;"
+    />
+    <title>DOC</title>
+    <style>
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background: #0b1220;
+        color: #e5e7eb;
+        overflow: hidden;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+
+      #onlyoffice {
+        position: absolute;
+        inset: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div id="onlyoffice"></div>
+    </div>
+
+    <script>
+      ;(() => {
+        let editor = null
+        let apiLoadedFrom = null
+        let stats = { page: null, totalPages: null, wordCount: null }
+
+        const onlyofficeEl = document.getElementById('onlyoffice')
+
+        const post = (type, payload) => {
+          window.parent.postMessage({ type, payload }, '*')
+        }
+
+        const normalizeKey = (value) =>
+          String(value || '')
+            .replace(/[\s_-]+/g, '')
+            .toLowerCase()
+
+        const toCount = (value) => {
+          if (typeof value === 'number' && Number.isFinite(value)) {
+            return Math.max(0, Math.floor(value))
+          }
+          if (typeof value !== 'string') return null
+          const numeric = value.replace(/,/g, '').match(/\d+/)
+          if (!numeric) return null
+          const parsed = Number.parseInt(numeric[0], 10)
+          if (!Number.isFinite(parsed)) return null
+          return Math.max(0, parsed)
+        }
+
+        const parseStatsFromPayload = (payload) => {
+          let target = payload
+          if (typeof target === 'string') {
+            try {
+              target = JSON.parse(target)
+            } catch {
+              return { page: null, totalPages: null, wordCount: null }
+            }
+          }
+          if (target && typeof target === 'object' && target.data && typeof target.data === 'object') {
+            target = target.data
+          }
+          const next = { page: null, totalPages: null, wordCount: null }
+          if (!target || typeof target !== 'object') return next
+
+          const visited = new Set()
+          const walk = (node) => {
+            if (!node || typeof node !== 'object') return
+            if (visited.has(node)) return
+            visited.add(node)
+
+            if (Array.isArray(node)) {
+              for (const item of node) walk(item)
+              return
+            }
+
+            for (const [rawKey, value] of Object.entries(node)) {
+              const key = normalizeKey(rawKey)
+              const count = toCount(value)
+
+              if (count !== null) {
+                if ((key === 'pageindex' || key === 'currentpageindex') && next.page === null) {
+                  next.page = count + 1
+                } else if (
+                  (key === 'page' ||
+                    key === 'currentpage' ||
+                    key === 'pagenumber' ||
+                    key === 'currentpagenumber') &&
+                  next.page === null
+                ) {
+                  next.page = Math.max(1, count)
+                } else if (
+                  (key === 'pages' ||
+                    key === 'totalpages' ||
+                    key === 'pagecount' ||
+                    key === 'documentpages') &&
+                  next.totalPages === null
+                ) {
+                  next.totalPages = Math.max(1, count)
+                } else if (
+                  (key === 'wordcount' ||
+                    key === 'wordscount' ||
+                    key === 'words' ||
+                    key === 'totalwords') &&
+                  next.wordCount === null
+                ) {
+                  next.wordCount = count
+                }
+              }
+
+              if (value && typeof value === 'object') {
+                walk(value)
+              }
+            }
+          }
+
+          walk(target)
+          return next
+        }
+
+        const mergeStats = (partial) => {
+          const merged = {
+            page: partial.page ?? stats.page,
+            totalPages: partial.totalPages ?? stats.totalPages,
+            wordCount: partial.wordCount ?? stats.wordCount
+          }
+          const unchanged =
+            merged.page === stats.page &&
+            merged.totalPages === stats.totalPages &&
+            merged.wordCount === stats.wordCount
+          if (unchanged) return
+          stats = merged
+          post('ONLYOFFICE_STATS', stats)
+        }
+
+        const consumeStatsPayload = (payload) => {
+          const parsed = parseStatsFromPayload(payload)
+          if (
+            parsed.page === null &&
+            parsed.totalPages === null &&
+            parsed.wordCount === null
+          ) {
+            return
+          }
+          mergeStats(parsed)
+        }
+
+        const postToEmbeddedEditors = (message) => {
+          const children = Array.from(document.querySelectorAll('iframe'))
+          for (const child of children) {
+            try {
+              child.contentWindow?.postMessage(message, '*')
+            } catch {
+              // Ignore cross-origin frame messaging errors.
+            }
+          }
+        }
+
+        const destroyEditor = () => {
+          try {
+            if (editor && typeof editor.destroyEditor === 'function') {
+              editor.destroyEditor()
+            }
+          } catch {}
+          editor = null
+          if (onlyofficeEl) onlyofficeEl.innerHTML = ''
+        }
+
+        const loadScript = (src) =>
+          new Promise((resolve, reject) => {
+            const script = document.createElement('script')
+            script.src = src
+            script.async = true
+            script.onload = () => resolve()
+            script.onerror = async () => {
+              let detail = ''
+              try {
+                const res = await fetch(src, { method: 'GET' })
+                const contentType = res.headers.get('content-type') || ''
+                const text = await res.text().catch(() => '')
+                const snippet = text ? text.slice(0, 300).trim() : ''
+                detail = ` (HTTP ${res.status} ${res.statusText}${contentType ? `; ${contentType}` : ''}${
+                  snippet ? `; ${snippet}` : ''
+                })`
+              } catch (err) {
+                detail = ` (${err && err.message ? err.message : String(err)})`
+              }
+              reject(new Error(`Failed to load ${src}${detail}`))
+            }
+            document.head.appendChild(script)
+          })
+
+        const ensureApi = async (docServerUrl) => {
+          const normalized = String(docServerUrl || '').trim().replace(/\/+$/, '')
+          if (!normalized) throw new Error('Missing docServerUrl')
+          if (apiLoadedFrom === normalized && window.DocsAPI && window.DocsAPI.DocEditor) return
+          apiLoadedFrom = normalized
+          await loadScript(`${normalized}/web-apps/apps/api/documents/api.js`)
+        }
+
+        const openDoc = async (payload) => {
+          const { docServerUrl, config } = payload || {}
+          destroyEditor()
+          stats = { page: null, totalPages: null, wordCount: null }
+          post('ONLYOFFICE_STATS', stats)
+
+          await ensureApi(docServerUrl)
+          if (!window.DocsAPI || !window.DocsAPI.DocEditor) {
+            throw new Error('ONLYOFFICE Docs API not available')
+          }
+
+          const nextConfig = Object.assign({ width: '100%', height: '100%' }, config || {})
+          nextConfig.events = Object.assign({}, nextConfig.events || {}, {
+            onAppReady: (e) => {
+              consumeStatsPayload(e)
+              post('ONLYOFFICE_APP_READY', e)
+            },
+            onInfo: (e) => {
+              consumeStatsPayload(e)
+              post('ONLYOFFICE_INFO', e)
+            },
+            onMetaChange: (e) => {
+              consumeStatsPayload(e)
+              post('ONLYOFFICE_META', e)
+            },
+            onDocumentReady: () => post('ONLYOFFICE_DOCUMENT_READY', null),
+            onDocumentStateChange: (e) => {
+              consumeStatsPayload(e)
+              post('ONLYOFFICE_STATE', e)
+            },
+            onRequestClose: () => post('ONLYOFFICE_REQUEST_CLOSE', null),
+            onError: (e) => post('ONLYOFFICE_ERROR', e)
+          })
+
+          editor = new window.DocsAPI.DocEditor('onlyoffice', nextConfig)
+        }
+
+        window.addEventListener('message', async (event) => {
+          if (event.source !== window.parent) {
+            consumeStatsPayload(event.data)
+            return
+          }
+          const data = event.data || {}
+          if (data.type === 'ONLYOFFICE_GOTO_PAGE' || data.type === 'ONLYOFFICE_STEP_PAGE') {
+            postToEmbeddedEditors(data)
+            return
+          }
+          if (data.type === 'ONLYOFFICE_OPEN') {
+            try {
+              await openDoc(data.payload)
+              post('ONLYOFFICE_OPENED', null)
+            } catch (err) {
+              post('ONLYOFFICE_ERROR', {
+                message: err && err.message ? err.message : String(err)
+              })
+            }
+            return
+          }
+          if (data.type === 'ONLYOFFICE_DESTROY') {
+            destroyEditor()
+          }
+        })
+
+        post('ONLYOFFICE_FRAME_READY', null)
+      })()
+    </script>
+  </body>
+</html>

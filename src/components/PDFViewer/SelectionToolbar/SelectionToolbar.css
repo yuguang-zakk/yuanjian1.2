@@ -1,0 +1,102 @@
+.selection-toolbar {
+  position: fixed;
+  z-index: 9999;
+  transform: translateX(-50%);
+  pointer-events: auto;
+}
+
+.selection-toolbar-items {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15), 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+.st-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.15s ease;
+  color: #333;
+}
+
+.st-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.st-btn:active {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.st-btn-labeled {
+  padding: 6px 10px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.st-btn-labeled span {
+  white-space: nowrap;
+}
+
+.st-btn-icon {
+  padding: 6px;
+  width: 32px;
+  height: 32px;
+}
+
+.st-btn-highlight {
+  color: #f59e0b;
+}
+
+.st-btn-highlight:hover {
+  background: rgba(245, 158, 11, 0.12);
+}
+
+.st-divider {
+  width: 1px;
+  height: 20px;
+  background: rgba(0, 0, 0, 0.12);
+  margin: 0 4px;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .selection-toolbar-items {
+    background: rgba(40, 40, 40, 0.95);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4), 0 0 1px rgba(255, 255, 255, 0.1);
+  }
+
+  .st-btn {
+    color: #e0e0e0;
+  }
+
+  .st-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .st-btn:active {
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .st-divider {
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .st-btn-highlight {
+    color: #fbbf24;
+  }
+
+  .st-btn-highlight:hover {
+    background: rgba(251, 191, 36, 0.15);
+  }
+}

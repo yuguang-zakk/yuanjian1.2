@@ -1,0 +1,532 @@
+{
+  "version": "2.6",
+  "children": [
+    {
+      "type": "frame",
+      "id": "ayA2Y",
+      "x": 114,
+      "y": -72,
+      "name": "Frame",
+      "clip": true,
+      "width": 360,
+      "fill": "#F7F6F3",
+      "layout": "vertical",
+      "gap": 20,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "901md",
+          "name": "closeBtn",
+          "width": 32,
+          "height": 32,
+          "fill": "#FFFFFF",
+          "cornerRadius": 10,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000008",
+            "offset": {
+              "x": 0,
+              "y": 2
+            },
+            "blur": 20
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "3CGuG",
+              "name": "closeIcon",
+              "width": 16,
+              "height": 16,
+              "iconFontName": "x",
+              "iconFontFamily": "lucide",
+              "fill": "#6B6B6B"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "d4ZRu",
+          "name": "taskGrid",
+          "width": 305,
+          "height": 389,
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "M1foz",
+              "name": "col1",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "C4SEd",
+                  "name": "voiceCard",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 14,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000006",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 30
+                  },
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "Vc1Qg",
+                      "name": "voiceIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "mic",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7C9070"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wgndo",
+                      "name": "voiceLabel",
+                      "fill": "#2D2D2D",
+                      "content": "Voice Summary",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "35X6P",
+                  "name": "notesCard",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 14,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000006",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 30
+                  },
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "n5eYs",
+                      "name": "notesIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "sticky-note",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7C9070"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bCqnO",
+                      "name": "notesLabel",
+                      "fill": "#2D2D2D",
+                      "content": "Notes",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XXHO2",
+                  "name": "annotatorCard",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 14,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000006",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 30
+                  },
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "sFMCS",
+                      "name": "annotatorIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "highlighter",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7C9070"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FyWPL",
+                      "name": "annotatorLabel",
+                      "fill": "#2D2D2D",
+                      "content": "Annotator",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ml2AE",
+              "name": "col2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tkEy0",
+                  "name": "mindCard",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 14,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000006",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 30
+                  },
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "l8Vty",
+                      "name": "mindIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "git-branch",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7C9070"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1nQK7",
+                      "name": "mindLabel",
+                      "fill": "#2D2D2D",
+                      "content": "Mind Maps",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3vMel",
+                  "name": "summaryCard",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 14,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000006",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 30
+                  },
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "h801O",
+                      "name": "summaryIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "file-text",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7C9070"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eIIEO",
+                      "name": "summaryLabel",
+                      "fill": "#2D2D2D",
+                      "content": "Summary",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "4AGR2",
+                  "name": "viewAllCard",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 14,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000006",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 30
+                  },
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "JyX7L",
+                      "name": "viewAllIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "grid-3x3",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7C9070"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ayNM4",
+                      "name": "viewAllLabel",
+                      "fill": "#2D2D2D",
+                      "content": "View All",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "FQhMb",
+          "name": "dividerLine",
+          "fill": "#E5E4E1",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "ldPod",
+          "name": "suggestionSection",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "text",
+              "id": "EiOYf",
+              "name": "suggestionTitle",
+              "fill": "#8e8e93",
+              "textGrowth": "fixed-width-height",
+              "width": 132,
+              "height": 17,
+              "content": "Suggested questions",
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 12,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "qDeHd",
+              "name": "suggestionsList",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "snZUB",
+                  "name": "suggestion1",
+                  "width": 300,
+                  "height": 30,
+                  "fill": "transparent",
+                  "cornerRadius": 6,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "enabled": false,
+                    "color": "#000000"
+                  },
+                  "gap": 10,
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sxWYU",
+                      "name": "suggestion1Text",
+                      "fill": "#2D2D2D",
+                      "content": "Summarize this document for me",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T6hZD",
+                  "name": "suggestion2",
+                  "width": 300,
+                  "height": 30,
+                  "fill": "transparent",
+                  "cornerRadius": 6,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "enabled": false,
+                    "color": "#000000"
+                  },
+                  "gap": 10,
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5Q2Nq",
+                      "name": "suggestion2Text",
+                      "fill": "#2D2D2D",
+                      "content": "Create a mind map of key concepts",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IGfqr",
+                  "name": "suggestion3",
+                  "width": 300,
+                  "height": 30,
+                  "fill": "transparent",
+                  "cornerRadius": 6,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "enabled": false,
+                    "color": "#000000"
+                  },
+                  "gap": 10,
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dcImZ",
+                      "name": "suggestion3Text",
+                      "fill": "#2D2D2D",
+                      "content": "What are the main takeaways?",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "0kT4H",
+          "name": "messageCard",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 14,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000006",
+            "offset": {
+              "x": 0,
+              "y": 4
+            },
+            "blur": 30
+          },
+          "gap": 12,
+          "padding": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ZGAhq",
+              "name": "messagePlaceholder",
+              "fill": "#8E8E93",
+              "content": "Ask me  anything...",
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

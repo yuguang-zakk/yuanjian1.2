@@ -1,0 +1,82 @@
+{
+  "id": "cae431f7-a524-439f-be01-87cc57b28c22",
+  "title": "",
+  "createdAt": 1770194386507,
+  "updatedAt": 1770441343826,
+  "snapshot": {
+    "type": "page",
+    "meta": {
+      "id": "cae431f7-a524-439f-be01-87cc57b28c22",
+      "title": "",
+      "createDate": 1770194386555,
+      "tags": []
+    },
+    "blocks": {
+      "type": "block",
+      "id": "qsS6nhOUqt",
+      "flavour": "affine:page",
+      "version": 2,
+      "props": {
+        "title": {
+          "$blocksuite:internal:text$": true,
+          "delta": []
+        }
+      },
+      "children": [
+        {
+          "type": "block",
+          "id": "9awcrQumse",
+          "flavour": "affine:surface",
+          "version": 5,
+          "props": {
+            "elements": {}
+          },
+          "children": []
+        },
+        {
+          "type": "block",
+          "id": "nYE7EU0W9F",
+          "flavour": "affine:note",
+          "version": 1,
+          "props": {
+            "xywh": "[0, 0, 800, 92]",
+            "background": {
+              "dark": "#252525",
+              "light": "#ffffff"
+            },
+            "index": "a0",
+            "lockedBySelf": false,
+            "hidden": false,
+            "displayMode": "both",
+            "edgeless": {
+              "style": {
+                "borderRadius": 8,
+                "borderSize": 4,
+                "borderStyle": "none",
+                "shadowType": "--affine-note-shadow-box"
+              }
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "jRV346FKGj",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": []
+                },
+                "collapsed": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "yjsUpdate": null
+}

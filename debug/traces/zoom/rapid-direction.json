@@ -1,0 +1,17 @@
+{
+  "traceVersion": 1,
+  "name": "rapid-direction-switch",
+  "deviceClass": "macos-trackpad",
+  "events": [
+    { "tMs": 0, "type": "wheel", "deltaY": -5.4, "originXRatio": 0.47, "originYRatio": 0.43, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 16, "type": "wheel", "deltaY": -11.2, "originXRatio": 0.48, "originYRatio": 0.44, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 34, "type": "wheel", "deltaY": -3.8, "originXRatio": 0.50, "originYRatio": 0.45, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 56, "type": "wheel", "deltaY": 8.9, "originXRatio": 0.53, "originYRatio": 0.47, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 77, "type": "wheel", "deltaY": 12.7, "originXRatio": 0.55, "originYRatio": 0.48, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 96, "type": "wheel", "deltaY": 4.5, "originXRatio": 0.56, "originYRatio": 0.48, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 117, "type": "wheel", "deltaY": -9.8, "originXRatio": 0.54, "originYRatio": 0.47, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 136, "type": "wheel", "deltaY": -6.1, "originXRatio": 0.53, "originYRatio": 0.47, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 158, "type": "wheel", "deltaY": 6.8, "originXRatio": 0.52, "originYRatio": 0.46, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" },
+    { "tMs": 178, "type": "wheel", "deltaY": 3.4, "originXRatio": 0.50, "originYRatio": 0.45, "modifiers": { "ctrlKey": true }, "streamId": "wheel-rapid" }
+  ]
+}

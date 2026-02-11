@@ -1,0 +1,19 @@
+{
+  "scenario": "zoom",
+  "message": "DOCTOR zoom: failed Error: Timed out waiting for zoom visual release (back-to-back)",
+  "traceSet": "default",
+  "traceName": null,
+  "failedAssertionId": null,
+  "timestamp": "2026-02-10T08:28:19.481Z",
+  "results": [
+    {
+      "scenario": "zoom",
+      "ok": false,
+      "durationMs": 24561,
+      "warnings": [
+        "console errors: 1"
+      ],
+      "marker": "DOCTOR zoom: failed Error: Timed out waiting for zoom visual release (back-to-back)"
+    }
+  ]
+}

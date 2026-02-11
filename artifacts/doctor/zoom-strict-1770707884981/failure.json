@@ -1,0 +1,26 @@
+{
+  "scenario": "zoom-continuous",
+  "message": "DOCTOR zoom-continuous: failed Error: Post-release settlement took too long (502.0ms)",
+  "traceSet": "default",
+  "traceName": null,
+  "failedAssertionId": null,
+  "timestamp": "2026-02-10T07:18:04.982Z",
+  "results": [
+    {
+      "scenario": "zoom",
+      "ok": true,
+      "durationMs": 10126,
+      "warnings": [],
+      "marker": "DOCTOR zoom: ok"
+    },
+    {
+      "scenario": "zoom-continuous",
+      "ok": false,
+      "durationMs": 21569,
+      "warnings": [
+        "console errors: 1"
+      ],
+      "marker": "DOCTOR zoom-continuous: failed Error: Post-release settlement took too long (502.0ms)"
+    }
+  ]
+}

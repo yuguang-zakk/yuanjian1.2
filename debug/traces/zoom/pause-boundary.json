@@ -1,0 +1,15 @@
+{
+  "traceVersion": 1,
+  "name": "pause-near-debounce-boundary",
+  "deviceClass": "macos-trackpad",
+  "events": [
+    { "tMs": 0, "type": "wheel", "deltaY": -3.4, "originXRatio": 0.60, "originYRatio": 0.46, "modifiers": { "ctrlKey": true }, "streamId": "wheel-boundary" },
+    { "tMs": 42, "type": "wheel", "deltaY": -2.6, "originXRatio": 0.61, "originYRatio": 0.46, "modifiers": { "ctrlKey": true }, "streamId": "wheel-boundary" },
+    { "tMs": 89, "type": "wheel", "deltaY": -3.1, "originXRatio": 0.62, "originYRatio": 0.47, "modifiers": { "ctrlKey": true }, "streamId": "wheel-boundary" },
+    { "tMs": 252, "type": "wheel", "deltaY": -2.4, "originXRatio": 0.62, "originYRatio": 0.47, "modifiers": { "ctrlKey": true }, "streamId": "wheel-boundary" },
+    { "tMs": 408, "type": "wheel", "deltaY": 2.7, "originXRatio": 0.61, "originYRatio": 0.47, "modifiers": { "ctrlKey": true }, "streamId": "wheel-boundary" },
+    { "tMs": 572, "type": "wheel", "deltaY": 3.2, "originXRatio": 0.60, "originYRatio": 0.46, "modifiers": { "ctrlKey": true }, "streamId": "wheel-boundary" },
+    { "tMs": 719, "type": "wheel", "deltaY": -2.2, "originXRatio": 0.58, "originYRatio": 0.45, "modifiers": { "ctrlKey": true }, "streamId": "wheel-boundary" },
+    { "tMs": 878, "type": "wheel", "deltaY": 2.1, "originXRatio": 0.57, "originYRatio": 0.45, "modifiers": { "ctrlKey": true }, "streamId": "wheel-boundary" }
+  ]
+}

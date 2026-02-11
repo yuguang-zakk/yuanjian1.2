@@ -1,0 +1,491 @@
+{
+  "pdfPath": "/Users/zakk/Documents/yunjian/pdfviewer/localfolder/prml-web-sol-2009-09-08.pdf",
+  "updatedAt": 1770801515288,
+  "comments": [
+    {
+      "id": "1770665676240-tb7zn23o3",
+      "pageNumber": 5,
+      "rects": [
+        {
+          "x": 232.52130126953125,
+          "y": 520.375,
+          "width": 57.8837890625,
+          "height": 13
+        }
+      ],
+      "annotationStyle": {
+        "color": "#4DB6AC",
+        "opacity": 0.9,
+        "thickness": 3,
+        "style": "underline"
+      },
+      "text": "",
+      "selectedText": " 14: Combi",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "1770665676240-tb7zn23o3",
+          "title": "",
+          "createDate": 1770665676262,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "pahlqFWMw2",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "S6_LyZOmXN",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "p4_UU494U5",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0, 0, 800, 92]",
+                "background": {
+                  "dark": "#252525",
+                  "light": "#ffffff"
+                },
+                "index": "a0",
+                "lockedBySelf": false,
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "JLm3sYGCX1",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    },
+                    "collapsed": false
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1770665676240,
+      "updatedAt": 1770666662014
+    },
+    {
+      "id": "1770665737330-op3uhb81t",
+      "pageNumber": 5,
+      "rects": [
+        {
+          "x": 260.74160948135545,
+          "y": 497.2717519976324,
+          "width": 25.270216491103138,
+          "height": 11.837821840781297
+        }
+      ],
+      "annotationStyle": {
+        "color": "#2563EB",
+        "opacity": 0.9,
+        "thickness": 3,
+        "style": "underline"
+      },
+      "text": "",
+      "selectedText": "ontin",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "1770665737330-op3uhb81t",
+          "title": "",
+          "createDate": 1770665737349,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "G5U76LElD1",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "v5872iMbBN",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "KnuLuISQtt",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0, 0, 800, 92]",
+                "background": {
+                  "dark": "#252525",
+                  "light": "#ffffff"
+                },
+                "index": "a0",
+                "lockedBySelf": false,
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "NGN7zSlS6H",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    },
+                    "collapsed": false
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1770665737330,
+      "updatedAt": 1770666016387
+    },
+    {
+      "id": "1770666019827-wj1z2zx21",
+      "pageNumber": 5,
+      "rects": [
+        {
+          "x": 274.62426773531894,
+          "y": 461.4532439495512,
+          "width": 19.76798864150144,
+          "height": 12.119834867249935
+        }
+      ],
+      "annotationStyle": {
+        "color": "#2563EB",
+        "opacity": 0.9,
+        "thickness": 3,
+        "style": "underline"
+      },
+      "text": "",
+      "selectedText": "Mod",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "1770666019827-wj1z2zx21",
+          "title": "",
+          "createDate": 1770666019834,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "wH03urhaJ2",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "EsM5SmF6_s",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "3z4C6_vwPW",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0, 0, 800, 92]",
+                "background": {
+                  "dark": "#252525",
+                  "light": "#ffffff"
+                },
+                "index": "a0",
+                "lockedBySelf": false,
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "4UNH6SC3JK",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    },
+                    "collapsed": false
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1770666019827,
+      "updatedAt": 1770666144313
+    },
+    {
+      "id": "1770666859051-oxrx83wra",
+      "pageNumber": 3,
+      "rects": [
+        {
+          "x": 195.9210205078125,
+          "y": 524.90625,
+          "width": 55.36041259765625,
+          "height": 12
+        }
+      ],
+      "annotationStyle": {
+        "color": "#2563EB",
+        "opacity": 0.9,
+        "thickness": 3,
+        "style": "underline"
+      },
+      "text": "",
+      "selectedText": " of Oxford pr",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "1770666859051-oxrx83wra",
+          "title": "",
+          "createDate": 1770667024957,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "tfllX624yU",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "VZ9atjZD6A",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "Avd2Zsm-1F",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0, 0, 800, 92]",
+                "background": {
+                  "dark": "#252525",
+                  "light": "#ffffff"
+                },
+                "index": "a0",
+                "lockedBySelf": false,
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "hXXyYwAzwa",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    },
+                    "collapsed": false
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1770666859051,
+      "updatedAt": 1770667090768
+    },
+    {
+      "id": "1770667095628-toozwk5we",
+      "pageNumber": 3,
+      "rects": [
+        {
+          "x": 292.1295166015625,
+          "y": 524.90625,
+          "width": 20.8721923828125,
+          "height": 12
+        }
+      ],
+      "annotationStyle": {
+        "color": "#F06292",
+        "opacity": 0.9,
+        "thickness": 3,
+        "style": "underline"
+      },
+      "text": "",
+      "selectedText": "luabl",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "1770667095628-toozwk5we",
+          "title": "",
+          "createDate": 1770667095635,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "T8MBDbf7Sd",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "_I3hGGxS3q",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "cgK1gvBW0k",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0, 0, 800, 92]",
+                "background": {
+                  "dark": "#252525",
+                  "light": "#ffffff"
+                },
+                "index": "a0",
+                "lockedBySelf": false,
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "gY01D8vITN",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    },
+                    "collapsed": false
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1770667095628,
+      "updatedAt": 1770667224014
+    }
+  ]
+}

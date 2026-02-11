@@ -1,0 +1,283 @@
+{
+  "pdfPath": "/Users/zakk/Documents/yunjian/pdfviewer/localfolder/GRE镇考机经词7.0-乱序 (1) (1) (1) (1) (1) (1).pdf",
+  "updatedAt": 1770666323229,
+  "comments": [
+    {
+      "id": "1770317053359-yin7nyekm",
+      "pageNumber": 5,
+      "rects": [
+        {
+          "x": 297.24969482421875,
+          "y": 491.8125,
+          "width": 28.831298828125,
+          "height": 11.5
+        },
+        {
+          "x": 325.953125,
+          "y": 492.8125,
+          "width": 2.765625,
+          "height": 9.953125
+        },
+        {
+          "x": 325.953125,
+          "y": 491.8125,
+          "width": 2.765625,
+          "height": 11.5
+        },
+        {
+          "x": 328.3359375,
+          "y": 491.8125,
+          "width": 30.5635986328125,
+          "height": 11.5
+        }
+      ],
+      "annotationStyle": {
+        "color": "#2563EB",
+        "opacity": 0.9,
+        "thickness": 3,
+        "style": "underline"
+      },
+      "text": "f",
+      "selectedText": "essary 避免，",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "1770317053359-yin7nyekm",
+          "title": "",
+          "createDate": 1770317053384,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "aoDFqXEkMS",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "6LcHI08X7O",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "BhE0sWo2hu",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0, 0, 800, 92]",
+                "background": {
+                  "dark": "#252525",
+                  "light": "#ffffff"
+                },
+                "index": "a0",
+                "lockedBySelf": false,
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "1kcf2lyZrq",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    },
+                    "collapsed": false
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1770317053359,
+      "updatedAt": 1770650017089
+    },
+    {
+      "id": "1770476657123-4us1se0vp",
+      "pageNumber": 9,
+      "rects": [
+        {
+          "x": 302.90936696871677,
+          "y": 460.4528535980149,
+          "width": 29.338329576169794,
+          "height": 11.343495214462955
+        },
+        {
+          "x": 332.1461804324707,
+          "y": 461.1618220489188,
+          "width": 2.763869195320808,
+          "height": 9.947713576745834
+        },
+        {
+          "x": 332.1461804324707,
+          "y": 460.4528535980149,
+          "width": 2.763869195320808,
+          "height": 11.343495214462955
+        },
+        {
+          "x": 334.82142857142856,
+          "y": 461.1618220489188,
+          "width": 35.06568170362903,
+          "height": 9.947713576745834
+        },
+        {
+          "x": 334.82142857142856,
+          "y": 460.4528535980149,
+          "width": 35.06568170362903,
+          "height": 11.343495214462955
+        },
+        {
+          "x": 369.8821339950372,
+          "y": 461.1618220489188,
+          "width": 2.763869195320808,
+          "height": 9.947713576745834
+        },
+        {
+          "x": 369.8821339950372,
+          "y": 460.4528535980149,
+          "width": 2.763869195320808,
+          "height": 11.343495214462955
+        },
+        {
+          "x": 372.6183091102446,
+          "y": 460.4528535980149,
+          "width": 49.25483019374778,
+          "height": 11.343495214462955
+        }
+      ],
+      "annotationStyle": {
+        "color": "#2563EB",
+        "opacity": 0.9,
+        "thickness": 3,
+        "style": "underline"
+      },
+      "text": "",
+      "selectedText": " drawn ridicule from Kellya",
+      "snapshot": null,
+      "createdAt": 1770476657123,
+      "updatedAt": 1770476657123
+    },
+    {
+      "id": "1770664541896-9cdlloe6q",
+      "pageNumber": 6,
+      "rects": [
+        {
+          "x": 274.90679931640625,
+          "y": 219.0625,
+          "width": 50.99578857421875,
+          "height": 12
+        }
+      ],
+      "annotationStyle": {
+        "color": "#2563EB",
+        "opacity": 0.9,
+        "thickness": 1,
+        "style": "underline"
+      },
+      "text": "",
+      "selectedText": " willing to ta",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "1770664541896-9cdlloe6q",
+          "title": "",
+          "createDate": 1770666156940,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "PUSUgHhwI8",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "SzphRk09Tr",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "glhmfrsBB6",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0, 0, 800, 92]",
+                "background": {
+                  "dark": "#252525",
+                  "light": "#ffffff"
+                },
+                "index": "a0",
+                "lockedBySelf": false,
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "mjUy5FvX7i",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    },
+                    "collapsed": false
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1770664541896,
+      "updatedAt": 1770666267580
+    }
+  ]
+}

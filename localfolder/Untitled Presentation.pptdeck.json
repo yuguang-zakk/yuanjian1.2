@@ -1,0 +1,22 @@
+{
+  "id": "c8463d18-40e9-4918-9b9a-ed8a1639e398",
+  "title": "Untitled Presentation",
+  "createdAt": 1770661447735,
+  "updatedAt": 1770661481702,
+  "deckData": {
+    "version": 1,
+    "page": {
+      "width": 960,
+      "height": 540
+    },
+    "slides": [
+      {
+        "id": "54cd90af-7d14-4fc1-8b02-7fbd440944c9",
+        "name": "Slide 1",
+        "notes": "",
+        "transition": "none",
+        "elements": []
+      }
+    ]
+  }
+}

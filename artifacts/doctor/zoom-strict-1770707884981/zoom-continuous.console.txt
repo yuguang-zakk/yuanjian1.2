@@ -1,0 +1,13 @@
+[2026-02-10T07:17:45.157Z] [info] http://127.0.0.1:5173/@vite/client:495 [vite] connecting...
+[2026-02-10T07:17:45.179Z] [info] http://127.0.0.1:5173/@vite/client:618 [vite] connected.
+[2026-02-10T07:17:50.065Z] [info] http://127.0.0.1:5173/node_modules/.vite/deps/chunk-USY3PKNG.js?v=dacfab4b:21551 %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+[2026-02-10T07:17:50.208Z] [warn] http://127.0.0.1:5173/node_modules/.vite/deps/chunk-N6WZ6EWO.js?v=dacfab4b:23 Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[2026-02-10T07:17:52.046Z] [warn] node:electron/js2c/renderer_init:2 %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged.
+[2026-02-10T07:18:04.751Z] [error] http://127.0.0.1:5173/src/components/PDFViewer/index.tsx:3938 DOCTOR zoom-continuous: failed Error: Post-release settlement took too long (502.0ms)

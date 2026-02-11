@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "ok": true,
+    "warnings": []
+  },
+  "report": {
+    "version": "1.0.0",
+    "pid": 47908,
+    "startedAt": 1770712452416,
+    "readyAt": 1770712459085,
+    "security": {
+      "webSecurity": true,
+      "allowRunningInsecureContent": false,
+      "contextIsolation": true,
+      "sandbox": false
+    },
+    "renderer": {
+      "console": [
+        {
+          "level": "info",
+          "message": "[vite] connecting...",
+          "source": "http://127.0.0.1:5173/@vite/client",
+          "line": 495,
+          "timestamp": 1770712453632
+        },
+        {
+          "level": "info",
+          "message": "[vite] connected.",
+          "source": "http://127.0.0.1:5173/@vite/client",
+          "line": 618,
+          "timestamp": 1770712453637
+        },
+        {
+          "level": "info",
+          "message": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+          "source": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-USY3PKNG.js?v=dacfab4b",
+          "line": 21551,
+          "timestamp": 1770712458611
+        },
+        {
+          "level": "warn",
+          "message": "Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.",
+          "source": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-N6WZ6EWO.js?v=dacfab4b",
+          "line": 23,
+          "timestamp": 1770712458758
+        },
+        {
+          "level": "warn",
+          "message": "%cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, consult\nhttps://electronjs.org/docs/tutorial/security.\nThis warning will not show up\nonce the app is packaged.",
+          "source": "node:electron/js2c/renderer_init",
+          "line": 2,
+          "timestamp": 1770712459087
+        },
+        {
+          "level": "error",
+          "message": "Warning: AbortException: TextLayer task cancelled.",
+          "source": "http://127.0.0.1:5173/node_modules/.vite/deps/react-pdf.js?v=dacfab4b",
+          "line": 19144,
+          "timestamp": 1770712459893
+        },
+        {
+          "level": "info",
+          "message": "DOCTOR zoom-toolbar: ok",
+          "source": "http://127.0.0.1:5173/src/components/PDFViewer/debug/useZoomDoctor.ts",
+          "line": 1405,
+          "timestamp": 1770712461106
+        }
+      ],
+      "events": [],
+      "network": []
+    },
+    "main": {
+      "events": []
+    }
+  }
+}

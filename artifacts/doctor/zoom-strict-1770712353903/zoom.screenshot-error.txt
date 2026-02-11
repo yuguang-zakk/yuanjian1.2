@@ -1,0 +1,1 @@
+Failed to capture screenshot (503): No active window

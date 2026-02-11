@@ -1,0 +1,10 @@
+.annotation-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  /* Ensure canvas is above PDF but below any UI overlays */
+  z-index: 10;
+}

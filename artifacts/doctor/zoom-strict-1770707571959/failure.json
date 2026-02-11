@@ -1,0 +1,54 @@
+{
+  "scenario": "zoom-trace-replay",
+  "message": "zoom-trace-replay smoke test did not complete",
+  "traceSet": "default",
+  "traceName": null,
+  "failedAssertionId": null,
+  "timestamp": "2026-02-10T07:12:51.960Z",
+  "results": [
+    {
+      "scenario": "zoom",
+      "ok": true,
+      "durationMs": 9586,
+      "warnings": [],
+      "marker": "DOCTOR zoom: ok"
+    },
+    {
+      "scenario": "zoom-continuous",
+      "ok": true,
+      "durationMs": 19410,
+      "warnings": [],
+      "marker": "DOCTOR zoom-continuous: ok {\"worstVisibleHoleRatio\":0,\"worstMidReleaseFrameDiff\":0,\"worstFinalReleaseFrameDiff\":0,\"worstPostCommitPanHoleRatio\":0,\"driftAtFirstExposedFramePx\":0,\"maxCorrectionAmplitudePx\":0,\"correctionSettleMs\":12,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":12,\"revealEdgeSamples\":20,\"revealEdgeEvaluatedWindows\":3,\"revealEdgePeakGeometryMismatchPx\":0,\"snapbackDetected\":false,\"worstPostReleaseRightDrift\":0,\"worstPostReleaseRightDriftMs\":0,\"worstPostReleaseGeometryMismatchPx\":0,\"worstPostReleaseGeometryMismatchMs\":0,\"worstPostReleaseSettleMs\":500,\"worstAnnotationDriftPx\":0,\"worstAnnotationDriftMs\":0,\"worstAnnotationHiddenMs\":0,\"midReleaseFrameSamples\":11,\"finalReleaseFrameSamples\":12,\"midReleaseFrameSpikeStreak\":0,\"finalReleaseFrameSpikeStreak\":0,\"midReleaseMs\":0.1,\"finalReleaseMs\":0}"
+    },
+    {
+      "scenario": "zoom-reveal-edge",
+      "ok": true,
+      "durationMs": 21425,
+      "warnings": [],
+      "marker": "DOCTOR zoom-reveal-edge: ok {\"revealEdgeSamples\":12,\"driftAtFirstExposedFramePx\":0,\"maxCorrectionAmplitudePx\":0,\"correctionSettleMs\":0,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":0,\"revealEdgeEvaluatedWindows\":6,\"peakRevealGeometryMismatchPx\":0,\"snapbackDetected\":false}"
+    },
+    {
+      "scenario": "zoom-toolbar",
+      "ok": true,
+      "durationMs": 9132,
+      "warnings": [],
+      "marker": "DOCTOR zoom-toolbar: ok"
+    },
+    {
+      "scenario": "zoom-perf",
+      "ok": true,
+      "durationMs": 10813,
+      "warnings": [],
+      "marker": "DOCTOR zoom-perf: ok {\"metrics\":{\"durationMs\":3428.4000000059605,\"frameCount\":385,\"meanFrameMs\":8.614545454545453,\"p95FrameMs\":8.400000000001455,\"p99FrameMs\":16.699999999999818,\"worstFrameMs\":33.399999999999636,\"longFrames\":4,\"veryLongFrames\":1,\"longFrameRate\":0.01038961038961039},\"queueStats\":{\"queueLength\":0,\"activeJobs\":0,\"byPriority\":{\"0\":0,\"1\":0,\"2\":0,\"3\":0},\"preloadPlan\":{\"currentScale\":1,\"nearestPreset\":1,\"adjacentScales\":[0.9],\"timestamp\":1770707533908}},\"tileCount\":8}"
+    },
+    {
+      "scenario": "zoom-trace-replay",
+      "ok": false,
+      "durationMs": 36942,
+      "warnings": [
+        "zoom-trace-replay smoke test did not complete"
+      ],
+      "marker": null
+    }
+  ]
+}

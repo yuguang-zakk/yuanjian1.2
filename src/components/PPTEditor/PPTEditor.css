@@ -1,0 +1,2590 @@
+.ppt-editor {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--bg-primary);
+}
+
+.ppt-editor.presenting {
+  background: #000;
+}
+
+.ppt-top-overlay {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  pointer-events: none;
+  z-index: 8;
+}
+
+.ppt-top-left,
+.ppt-top-center,
+.ppt-top-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.ppt-top-left {
+  justify-self: start;
+}
+
+.ppt-top-center {
+  justify-self: center;
+  min-width: 0;
+}
+
+.ppt-top-right {
+  justify-self: end;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.ppt-top-overlay.text-mode {
+  grid-template-columns: 1fr;
+}
+
+.ppt-top-overlay.text-mode .ppt-top-center {
+  justify-self: center;
+}
+
+@media (max-width: 920px) {
+  .ppt-top-left {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .ppt-top-right {
+    display: none;
+  }
+}
+
+.ppt-title-card {
+  max-width: 320px;
+  padding: 8px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.75);
+  color: #111827;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(14px);
+}
+
+:root[data-theme="dark"] .ppt-title-card {
+  background: rgba(22, 22, 26, 0.72);
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-title-card:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.ppt-title-input-floating {
+  width: 320px;
+  max-width: 40vw;
+  padding: 8px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(249, 115, 22, 0.55);
+  background: rgba(255, 255, 255, 0.85);
+  color: #111827;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(14px);
+}
+
+:root[data-theme="dark"] .ppt-title-input-floating {
+  background: rgba(22, 22, 26, 0.8);
+  color: var(--text-primary);
+}
+
+.ppt-title-input-floating:focus {
+  outline: none;
+  border-color: rgba(249, 115, 22, 0.85);
+}
+
+.ppt-tool-palette {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(14px);
+}
+
+.ppt-tool-item-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+:root[data-theme="dark"] .ppt-tool-palette {
+  background: rgba(22, 22, 26, 0.72);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-text-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
+  backdrop-filter: blur(16px);
+  max-width: min(1040px, 92vw);
+  overflow-x: auto;
+  overflow-y: visible;
+  scrollbar-width: none;
+}
+
+.ppt-text-toolbar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.ppt-text-toolbar-popover-row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  pointer-events: auto;
+}
+
+.ppt-text-toolbar::-webkit-scrollbar {
+  display: none;
+}
+
+:root[data-theme="dark"] .ppt-text-toolbar {
+  background: rgba(22, 22, 26, 0.78);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-bg-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
+  backdrop-filter: blur(16px);
+}
+
+:root[data-theme="dark"] .ppt-bg-toolbar {
+  background: rgba(22, 22, 26, 0.78);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-bg-toolbar-label {
+  font-size: 12px;
+  font-weight: 900;
+  color: rgba(17, 24, 39, 0.72);
+  margin-right: 4px;
+}
+
+:root[data-theme="dark"] .ppt-bg-toolbar-label {
+  color: rgba(250, 250, 249, 0.72);
+}
+
+.ppt-text-toolbar-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ppt-text-toolbar-divider {
+  width: 1px;
+  height: 26px;
+  background: rgba(17, 24, 39, 0.12);
+}
+
+:root[data-theme="dark"] .ppt-text-toolbar-divider {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.ppt-text-toolbar-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.ppt-text-toolbar-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(17, 24, 39, 0.74);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-text-toolbar-btn {
+  color: rgba(250, 250, 249, 0.78);
+}
+
+.ppt-text-toolbar-btn:hover {
+  background: rgba(249, 115, 22, 0.12);
+  color: rgba(17, 24, 39, 0.92);
+}
+
+:root[data-theme="dark"] .ppt-text-toolbar-btn:hover {
+  color: rgba(250, 250, 249, 0.92);
+}
+
+.ppt-text-toolbar-btn.active {
+  background: rgba(249, 115, 22, 0.16);
+  border-color: rgba(249, 115, 22, 0.55);
+  color: rgba(17, 24, 39, 0.95);
+}
+
+:root[data-theme="dark"] .ppt-text-toolbar-btn.active {
+  color: rgba(250, 250, 249, 0.92);
+}
+
+.ppt-text-toolbar-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ppt-text-toolbar-pill {
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.65);
+  color: rgba(17, 24, 39, 0.9);
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  max-width: 260px;
+}
+
+:root[data-theme="dark"] .ppt-text-toolbar-pill {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.68);
+  color: rgba(250, 250, 249, 0.92);
+}
+
+.ppt-text-toolbar-pill:hover {
+  border-color: rgba(249, 115, 22, 0.45);
+}
+
+.ppt-text-toolbar-pill.active {
+  border-color: rgba(249, 115, 22, 0.6);
+}
+
+.ppt-text-toolbar-pill:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ppt-text-toolbar-pill-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ppt-size-control {
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.65);
+  padding: 0 4px;
+  gap: 4px;
+}
+
+:root[data-theme="dark"] .ppt-size-control {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.68);
+}
+
+.ppt-text-size-input {
+  width: 62px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 850;
+  color: rgba(17, 24, 39, 0.9);
+  text-align: center;
+}
+
+:root[data-theme="dark"] .ppt-text-size-input {
+  color: rgba(250, 250, 249, 0.92);
+}
+
+.ppt-text-size-input:focus {
+  outline: none;
+}
+
+.ppt-text-size-input::-webkit-outer-spin-button,
+.ppt-text-size-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.ppt-text-size-input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.ppt-color-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+:root[data-theme="dark"] .ppt-color-dot {
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.ppt-opacity-label {
+  min-width: 44px;
+  text-align: right;
+}
+
+.ppt-popover {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px;
+  border-radius: 18px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(18px);
+  z-index: 22;
+  pointer-events: auto;
+}
+
+.ppt-popover.detached {
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+}
+
+:root[data-theme="dark"] .ppt-popover {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.92);
+}
+
+.ppt-popover-title {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: rgba(17, 24, 39, 0.62);
+  margin-bottom: 10px;
+}
+
+:root[data-theme="dark"] .ppt-popover-title {
+  color: rgba(250, 250, 249, 0.62);
+}
+
+.ppt-popover-section + .ppt-popover-section {
+  margin-top: 12px;
+}
+
+.ppt-popover-divider {
+  height: 1px;
+  margin: 12px 0;
+  background: rgba(17, 24, 39, 0.12);
+}
+
+:root[data-theme="dark"] .ppt-popover-divider {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.ppt-mini-popover {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ppt-mini-popover.list {
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 180px;
+}
+
+.ppt-mini-option {
+  width: 36px;
+  height: 36px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  background: rgba(17, 24, 39, 0.04);
+  color: rgba(17, 24, 39, 0.78);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  gap: 8px;
+}
+
+:root[data-theme="dark"] .ppt-mini-option {
+  background: rgba(250, 250, 249, 0.06);
+  color: rgba(250, 250, 249, 0.8);
+}
+
+.ppt-mini-option:hover {
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-mini-option.active {
+  background: rgba(249, 115, 22, 0.16);
+  border-color: rgba(249, 115, 22, 0.55);
+}
+
+.ppt-mini-option:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ppt-mini-option.wide {
+  width: auto;
+  justify-content: flex-start;
+  padding: 0 10px;
+}
+
+.ppt-mini-option.muted {
+  color: rgba(17, 24, 39, 0.58);
+}
+
+:root[data-theme="dark"] .ppt-mini-option.muted {
+  color: rgba(250, 250, 249, 0.58);
+}
+
+.ppt-mini-option-label {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ppt-link-input {
+  width: min(360px, 70vw);
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.95);
+  color: rgba(17, 24, 39, 0.94);
+  padding: 10px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+:root[data-theme="dark"] .ppt-link-input {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: rgba(22, 22, 26, 0.9);
+  color: rgba(250, 250, 249, 0.95);
+}
+
+.ppt-link-input:focus {
+  outline: none;
+  border-color: rgba(249, 115, 22, 0.65);
+}
+
+.ppt-link-error {
+  font-size: 11px;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+.ppt-link-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ppt-font-popover {
+  width: min(420px, 92vw);
+  max-height: 360px;
+  overflow: auto;
+}
+
+.ppt-font-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.ppt-font-option {
+  padding: 8px 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(17, 24, 39, 0.02);
+  color: rgba(17, 24, 39, 0.88);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  text-align: left;
+}
+
+:root[data-theme="dark"] .ppt-font-option {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(250, 250, 249, 0.06);
+  color: rgba(250, 250, 249, 0.9);
+}
+
+.ppt-font-option:hover {
+  border-color: rgba(249, 115, 22, 0.45);
+  background: rgba(249, 115, 22, 0.08);
+}
+
+.ppt-font-option.active {
+  border-color: rgba(249, 115, 22, 0.6);
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-color-popover {
+  width: min(360px, 92vw);
+}
+
+.ppt-color-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ppt-color-grid.custom {
+  margin-top: 10px;
+}
+
+.ppt-color-swatch {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  background: transparent;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-color-swatch {
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.ppt-color-swatch.active {
+  outline: 2px solid rgba(249, 115, 22, 0.75);
+  outline-offset: 2px;
+}
+
+.ppt-color-custom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ppt-color-input {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: transparent;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-color-input {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.ppt-color-hex {
+  font-size: 12px;
+  font-weight: 850;
+  color: rgba(17, 24, 39, 0.76);
+  user-select: text;
+}
+
+:root[data-theme="dark"] .ppt-color-hex {
+  color: rgba(250, 250, 249, 0.76);
+}
+
+.ppt-opacity-popover {
+  width: 240px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ppt-opacity-popover .ppt-opacity-slider {
+  flex: 1;
+  width: 100%;
+}
+
+.ppt-opacity-readout {
+  min-width: 44px;
+  text-align: right;
+  font-size: 12px;
+  font-weight: 850;
+  color: rgba(17, 24, 39, 0.76);
+}
+
+:root[data-theme="dark"] .ppt-opacity-readout {
+  color: rgba(250, 250, 249, 0.76);
+}
+
+.ppt-inspector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 18px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(14px);
+  max-width: min(920px, 70vw);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.ppt-inspector::-webkit-scrollbar {
+  display: none;
+}
+
+:root[data-theme="dark"] .ppt-inspector {
+  background: rgba(22, 22, 26, 0.74);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-inspector-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 6px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+:root[data-theme="dark"] .ppt-inspector-group {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.45);
+}
+
+.ppt-inspector-label {
+  font-size: 11px;
+  font-weight: 800;
+  color: rgba(17, 24, 39, 0.68);
+}
+
+:root[data-theme="dark"] .ppt-inspector-label {
+  color: rgba(250, 250, 249, 0.7);
+}
+
+.ppt-inspector-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(17, 24, 39, 0.76);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:root[data-theme="dark"] .ppt-inspector-btn {
+  color: rgba(250, 250, 249, 0.76);
+}
+
+.ppt-inspector-btn:hover {
+  background: rgba(249, 115, 22, 0.12);
+  color: rgba(17, 24, 39, 0.9);
+}
+
+:root[data-theme="dark"] .ppt-inspector-btn:hover {
+  color: rgba(250, 250, 249, 0.92);
+}
+
+.ppt-inspector-btn.active {
+  background: rgba(249, 115, 22, 0.16);
+  border-color: rgba(249, 115, 22, 0.55);
+  color: rgba(17, 24, 39, 0.95);
+}
+
+:root[data-theme="dark"] .ppt-inspector-btn.active {
+  color: rgba(250, 250, 249, 0.92);
+}
+
+.ppt-inspector-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ppt-inspector-action {
+  height: 32px;
+  border-radius: 11px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.85);
+  color: rgba(17, 24, 39, 0.86);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+.ppt-inspector-action:hover {
+  border-color: rgba(249, 115, 22, 0.45);
+  background: rgba(249, 115, 22, 0.12);
+}
+
+:root[data-theme="dark"] .ppt-inspector-action {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(22, 22, 26, 0.72);
+  color: rgba(250, 250, 249, 0.9);
+}
+
+.ppt-inspector-select {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.75);
+  color: rgba(17, 24, 39, 0.88);
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-inspector-select {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.7);
+  color: rgba(250, 250, 249, 0.9);
+}
+
+.ppt-inspector-number {
+  width: 68px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.75);
+  color: rgba(17, 24, 39, 0.88);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+:root[data-theme="dark"] .ppt-inspector-number {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.7);
+  color: rgba(250, 250, 249, 0.9);
+}
+
+.ppt-inspector-number:focus,
+.ppt-inspector-select:focus {
+  outline: none;
+  border-color: rgba(249, 115, 22, 0.7);
+}
+
+.ppt-inspector-color {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: transparent;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-inspector-color {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-opacity-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(17, 24, 39, 0.72);
+}
+
+:root[data-theme="dark"] .ppt-opacity-wrap {
+  color: rgba(250, 250, 249, 0.72);
+}
+
+.ppt-opacity-slider {
+  width: 120px;
+}
+
+.ppt-tool-pill {
+  width: 38px;
+  height: 38px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(17, 24, 39, 0.7);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-tool-pill {
+  color: rgba(250, 250, 249, 0.75);
+}
+
+.ppt-tool-pill:hover {
+  background: rgba(249, 115, 22, 0.12);
+  color: rgba(17, 24, 39, 0.9);
+}
+
+:root[data-theme="dark"] .ppt-tool-pill:hover {
+  color: var(--text-primary);
+}
+
+.ppt-tool-pill.active {
+  background: rgba(249, 115, 22, 0.16);
+  border-color: rgba(249, 115, 22, 0.55);
+  color: rgba(17, 24, 39, 0.95);
+}
+
+:root[data-theme="dark"] .ppt-tool-pill.active {
+  color: var(--text-primary);
+}
+
+.ppt-tool-pill:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .ppt-tool-pill[data-tool="table"] {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .ppt-tool-pill[data-tool="pen"] {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .ppt-tool-pill[data-tool="page-number"] {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .ppt-tool-pill[data-tool="transition"] {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .ppt-tool-pill[data-tool="link"] {
+    display: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .ppt-text-toolbar {
+    padding: 6px 10px;
+    gap: 8px;
+  }
+
+  .ppt-text-toolbar-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 12px;
+  }
+
+  .ppt-text-toolbar-pill {
+    height: 34px;
+    border-radius: 14px;
+  }
+
+  .ppt-text-size-input {
+    width: 54px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 860px) {
+  .ppt-text-toolbar [data-shrink="lg"] {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .ppt-text-toolbar [data-shrink="md"] {
+    display: none;
+  }
+}
+
+@media (max-width: 660px) {
+  .ppt-text-toolbar-divider {
+    display: none;
+  }
+}
+
+.ppt-shape-menu-wrap {
+  position: relative;
+}
+
+.ppt-shape-menu {
+  position: absolute;
+  top: 46px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(16px);
+  min-width: 168px;
+  z-index: 12;
+}
+
+:root[data-theme="dark"] .ppt-shape-menu {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.86);
+}
+
+.ppt-shape-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: none;
+  background: transparent;
+  color: rgba(17, 24, 39, 0.82);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 750;
+  text-align: left;
+}
+
+:root[data-theme="dark"] .ppt-shape-item {
+  color: rgba(250, 250, 249, 0.82);
+}
+
+.ppt-shape-item:hover {
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-shape-item span {
+  flex: 1;
+}
+
+.ppt-shape-divider {
+  height: 1px;
+  margin: 4px 6px;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+:root[data-theme="dark"] .ppt-shape-divider {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.ppt-top-action {
+  width: 38px;
+  height: 38px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.75);
+  color: rgba(17, 24, 39, 0.8);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(14px);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:root[data-theme="dark"] .ppt-top-action {
+  background: rgba(22, 22, 26, 0.72);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: rgba(250, 250, 249, 0.8);
+}
+
+.ppt-top-action:hover {
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-top-action.active {
+  border-color: rgba(249, 115, 22, 0.6);
+  background: rgba(249, 115, 22, 0.16);
+}
+
+.ppt-top-action:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ppt-bottom-bar {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+  z-index: 8;
+}
+
+.ppt-bottom-bar .ppt-bottom-surface {
+  pointer-events: auto;
+}
+
+.ppt-bottom-surface {
+  border-radius: 18px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.14);
+  backdrop-filter: blur(16px);
+}
+
+:root[data-theme="dark"] .ppt-bottom-surface {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.68);
+}
+
+.ppt-filmstrip-surface {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+}
+
+.ppt-controls-surface {
+  padding: 10px 12px;
+}
+
+.ppt-bottom-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0;
+}
+
+.ppt-bottom-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: rgba(17, 24, 39, 0.7);
+}
+
+:root[data-theme="dark"] .ppt-bottom-label {
+  color: rgba(250, 250, 249, 0.7);
+}
+
+.ppt-bottom-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 220px;
+}
+
+.ppt-zoom-slider {
+  width: 200px;
+}
+
+.ppt-zoom-pill {
+  padding: 6px 6px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: rgba(17, 24, 39, 0.76);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-zoom-pill {
+  background: transparent;
+  color: rgba(250, 250, 249, 0.76);
+}
+
+.ppt-bottom-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ppt-bottom-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.65);
+  color: rgba(17, 24, 39, 0.78);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:root[data-theme="dark"] .ppt-bottom-btn {
+  background: rgba(22, 22, 26, 0.7);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: rgba(250, 250, 249, 0.8);
+}
+
+.ppt-bottom-btn:hover {
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-bottom-btn.active {
+  border-color: rgba(249, 115, 22, 0.6);
+}
+
+.ppt-bottom-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ppt-bottom-btn-label {
+  width: auto;
+  min-width: 42px;
+  padding: 0 10px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.ppt-filmstrip-add {
+  width: 36px;
+  height: 36px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.65);
+  color: rgba(17, 24, 39, 0.78);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+:root[data-theme="dark"] .ppt-filmstrip-add {
+  background: rgba(22, 22, 26, 0.7);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: rgba(250, 250, 249, 0.8);
+}
+
+.ppt-filmstrip-add:hover {
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-filmstrip-add:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ppt-page-indicator-wrap {
+  position: relative;
+}
+
+.ppt-page-indicator {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.65);
+  color: rgba(17, 24, 39, 0.8);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-page-indicator {
+  background: rgba(22, 22, 26, 0.7);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: rgba(250, 250, 249, 0.8);
+}
+
+.ppt-page-jump {
+  position: absolute;
+  top: -44px;
+  right: 0;
+  padding: 8px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(14px);
+  z-index: 10;
+}
+
+:root[data-theme="dark"] .ppt-page-jump {
+  background: rgba(22, 22, 26, 0.82);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-page-jump-input {
+  width: 74px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(249, 115, 22, 0.5);
+  background: rgba(255, 255, 255, 0.9);
+  color: rgba(17, 24, 39, 0.9);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+:root[data-theme="dark"] .ppt-page-jump-input {
+  background: rgba(22, 22, 26, 0.88);
+  color: var(--text-primary);
+}
+
+.ppt-page-jump-input:focus {
+  outline: none;
+  border-color: rgba(249, 115, 22, 0.85);
+}
+
+.ppt-filmstrip {
+  position: relative;
+  padding: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex: 1;
+  min-height: 86px;
+}
+
+.ppt-filmstrip-virtual {
+  position: relative;
+  height: 86px;
+}
+
+.ppt-page-card {
+  position: absolute;
+  top: 0;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 16px;
+  padding: 6px;
+  width: 130px;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+:root[data-theme="dark"] .ppt-page-card {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.6);
+}
+
+.ppt-page-card.active {
+  border-color: rgba(249, 115, 22, 0.75);
+  box-shadow: 0 12px 26px rgba(249, 115, 22, 0.18);
+}
+
+.ppt-page-thumb {
+  width: 112px;
+  height: 63px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.ppt-page-thumb-canvas {
+  position: absolute;
+  inset: 0;
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.ppt-page-badge {
+  position: absolute;
+  left: 7px;
+  bottom: 7px;
+  width: 22px;
+  height: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.9);
+  color: rgba(17, 24, 39, 0.8);
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:root[data-theme="dark"] .ppt-page-badge {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(22, 22, 26, 0.82);
+  color: rgba(250, 250, 249, 0.82);
+}
+
+.ppt-grid-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(240, 239, 236, 0.92);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  z-index: 7;
+}
+
+:root[data-theme="dark"] .ppt-grid-overlay {
+  background: rgba(11, 11, 14, 0.92);
+}
+
+.ppt-grid-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+  margin-bottom: 14px;
+}
+
+:root[data-theme="dark"] .ppt-grid-header {
+  background: rgba(22, 22, 26, 0.72);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-grid-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: rgba(17, 24, 39, 0.8);
+}
+
+:root[data-theme="dark"] .ppt-grid-title {
+  color: rgba(250, 250, 249, 0.8);
+}
+
+.ppt-grid-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ppt-grid-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.65);
+  color: rgba(17, 24, 39, 0.8);
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-grid-btn {
+  background: rgba(22, 22, 26, 0.7);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: rgba(250, 250, 249, 0.8);
+}
+
+.ppt-grid-btn:hover {
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-grid {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  position: relative;
+  padding: 4px;
+}
+
+.ppt-grid-virtual {
+  position: relative;
+  min-height: 100%;
+}
+
+.ppt-grid-card {
+  position: absolute;
+  border-radius: 18px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.65);
+  padding: 12px;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+:root[data-theme="dark"] .ppt-grid-card {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.6);
+}
+
+.ppt-grid-card.active {
+  border-color: rgba(249, 115, 22, 0.75);
+}
+
+.ppt-grid-thumb {
+  width: 100%;
+  height: 146px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.ppt-grid-thumb-canvas {
+  position: absolute;
+  inset: 0;
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.ppt-grid-label {
+  font-size: 12px;
+  font-weight: 800;
+  color: rgba(17, 24, 39, 0.76);
+}
+
+:root[data-theme="dark"] .ppt-grid-label {
+  color: rgba(250, 250, 249, 0.76);
+}
+
+.ppt-editor.presenting .ppt-bottom-bar,
+.ppt-editor.presenting .ppt-top-overlay {
+  display: none;
+}
+
+.ppt-editor.presenting .ppt-stage-viewport {
+  background: #000;
+}
+
+.ppt-editor.presenting .ppt-stage {
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.ppt-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 14px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--hover-bg);
+}
+
+.ppt-toolbar-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
+.ppt-toolbar-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ppt-title-input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--hover-bg);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ppt-title-input:focus {
+  outline: none;
+  border-color: rgba(249, 115, 22, 0.7);
+}
+
+.ppt-title-input:disabled {
+  opacity: 0.6;
+}
+
+.ppt-save-pill {
+  flex: none;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--hover-bg);
+  color: var(--text-secondary);
+  background: var(--bg-primary);
+  white-space: nowrap;
+}
+
+.ppt-save-pill.saving {
+  border-color: rgba(99, 102, 241, 0.55);
+  color: var(--text-primary);
+}
+
+.ppt-toolbar-subtitle {
+  font-size: 11px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ppt-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.ppt-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--hover-bg);
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.ppt-tool-btn:hover {
+  background: var(--hover-bg);
+  color: var(--text-primary);
+}
+
+.ppt-tool-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ppt-tool-btn.active {
+  border-color: rgba(249, 115, 22, 0.8);
+  color: var(--text-primary);
+}
+
+.ppt-tool-btn.danger {
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+.ppt-tool-btn.danger:hover {
+  border-color: rgba(239, 68, 68, 0.7);
+  background: rgba(239, 68, 68, 0.08);
+}
+
+.ppt-toolbar-divider {
+  width: 1px;
+  height: 26px;
+  background: var(--hover-bg);
+  margin: 0 2px;
+}
+
+.ppt-export-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(249, 115, 22, 0.55);
+  background: rgba(249, 115, 22, 0.13);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ppt-export-btn:hover {
+  background: rgba(249, 115, 22, 0.18);
+  border-color: rgba(249, 115, 22, 0.75);
+}
+
+.ppt-export-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ppt-export-label {
+  display: none;
+}
+
+@media (min-width: 940px) {
+  .ppt-export-label {
+    display: inline;
+  }
+}
+
+.ppt-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.ppt-slides {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--hover-bg);
+  min-height: 0;
+}
+
+.ppt-slides-bottom {
+  flex: none;
+  height: 132px;
+}
+
+.ppt-slides-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--hover-bg);
+}
+
+.ppt-slides-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ppt-slides-title {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.ppt-slides-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  border: 1px solid var(--hover-bg);
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.ppt-slides-add:hover {
+  background: var(--hover-bg);
+  color: var(--text-primary);
+}
+
+.ppt-slides-add:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ppt-slides-list {
+  flex: 1;
+  min-height: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 10px 14px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.ppt-slide-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 10px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--hover-bg);
+  background: var(--bg-primary);
+  cursor: pointer;
+  color: var(--text-primary);
+  text-align: left;
+  min-width: 118px;
+}
+
+.ppt-slide-item:hover {
+  background: rgba(249, 115, 22, 0.05);
+}
+
+.ppt-slide-item.active {
+  border-color: rgba(249, 115, 22, 0.65);
+  box-shadow: 0 0 0 1px rgba(249, 115, 22, 0.2) inset;
+}
+
+.ppt-slide-thumb {
+  width: 118px;
+  height: 66px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+:root[data-theme="dark"] .ppt-slide-thumb {
+  background: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.ppt-slide-thumb-canvas {
+  position: absolute;
+  inset: 0;
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.ppt-slide-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.ppt-slide-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ppt-slide-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 20px;
+  border-radius: 999px;
+  border: 1px solid var(--hover-bg);
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+}
+
+.ppt-slide-count {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.ppt-canvas {
+  flex: 1;
+  min-height: 0;
+  background: var(--bg-tertiary);
+  display: flex;
+  flex-direction: column;
+}
+
+.ppt-stage-viewport {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ppt-loading {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(17, 24, 39, 0.65);
+  color: #ffffff;
+  font-size: 12px;
+  z-index: 3;
+}
+
+.ppt-stage-shell {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.ppt-stage-transform {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: top left;
+  will-change: transform;
+}
+
+.ppt-stage {
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 14px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+  touch-action: none;
+}
+
+.ppt-stage-transition-fade {
+  animation: pptStageFadeIn 360ms ease-out;
+}
+
+.ppt-stage-transition-slide-left {
+  animation: pptStageSlideLeftIn 360ms cubic-bezier(0.2, 0.82, 0.2, 1);
+}
+
+.ppt-stage-transition-zoom {
+  animation: pptStageZoomIn 360ms cubic-bezier(0.2, 0.82, 0.2, 1);
+}
+
+@keyframes pptStageFadeIn {
+  from {
+    opacity: 0.35;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pptStageSlideLeftIn {
+  from {
+    opacity: 0.7;
+    transform: translateX(34px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pptStageZoomIn {
+  from {
+    opacity: 0.65;
+    transform: scale(0.965);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.ppt-notes-panel {
+  position: absolute;
+  right: 16px;
+  bottom: 126px;
+  width: min(420px, 56vw);
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(16px);
+  z-index: 9;
+}
+
+:root[data-theme="dark"] .ppt-notes-panel {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.86);
+}
+
+.ppt-notes-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  font-size: 12px;
+  font-weight: 850;
+  color: rgba(17, 24, 39, 0.82);
+}
+
+:root[data-theme="dark"] .ppt-notes-panel-header {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+  color: rgba(250, 250, 249, 0.84);
+}
+
+.ppt-notes-close {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.78);
+  color: rgba(17, 24, 39, 0.82);
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-notes-close {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.74);
+  color: rgba(250, 250, 249, 0.86);
+}
+
+.ppt-notes-input {
+  width: 100%;
+  min-height: 160px;
+  resize: vertical;
+  border: none;
+  background: transparent;
+  color: rgba(17, 24, 39, 0.88);
+  font-size: 12px;
+  line-height: 1.45;
+  padding: 12px;
+}
+
+:root[data-theme="dark"] .ppt-notes-input {
+  color: rgba(250, 250, 249, 0.9);
+}
+
+.ppt-notes-input:focus {
+  outline: none;
+}
+
+.ppt-layer-panel {
+  position: absolute;
+  right: 16px;
+  top: 74px;
+  width: min(320px, 42vw);
+  max-height: min(520px, 70vh);
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(16px);
+  z-index: 9;
+  display: flex;
+  flex-direction: column;
+}
+
+:root[data-theme="dark"] .ppt-layer-panel {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.88);
+}
+
+.ppt-layer-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+:root[data-theme="dark"] .ppt-layer-panel-header {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-layer-panel-title {
+  font-size: 12px;
+  font-weight: 900;
+  color: rgba(17, 24, 39, 0.84);
+}
+
+:root[data-theme="dark"] .ppt-layer-panel-title {
+  color: rgba(250, 250, 249, 0.84);
+}
+
+.ppt-layer-panel-close {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.78);
+  color: rgba(17, 24, 39, 0.82);
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-layer-panel-close {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.74);
+  color: rgba(250, 250, 249, 0.86);
+}
+
+.ppt-layer-panel-actions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+:root[data-theme="dark"] .ppt-layer-panel-actions {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.ppt-layer-action {
+  height: 30px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.72);
+  color: rgba(17, 24, 39, 0.82);
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:root[data-theme="dark"] .ppt-layer-action {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(22, 22, 26, 0.72);
+  color: rgba(250, 250, 249, 0.86);
+}
+
+.ppt-layer-action:hover {
+  border-color: rgba(249, 115, 22, 0.45);
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-layer-action:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ppt-layer-list {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 10px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ppt-layer-empty {
+  padding: 16px 10px;
+  border-radius: 12px;
+  border: 1px dashed rgba(0, 0, 0, 0.12);
+  color: rgba(17, 24, 39, 0.62);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+:root[data-theme="dark"] .ppt-layer-empty {
+  border-color: rgba(255, 255, 255, 0.16);
+  color: rgba(250, 250, 249, 0.66);
+}
+
+.ppt-layer-row {
+  width: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+  color: rgba(17, 24, 39, 0.82);
+  padding: 8px 10px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .ppt-layer-row {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(22, 22, 26, 0.72);
+  color: rgba(250, 250, 249, 0.86);
+}
+
+.ppt-layer-row:hover {
+  border-color: rgba(249, 115, 22, 0.45);
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.ppt-layer-row.active {
+  border-color: rgba(249, 115, 22, 0.7);
+  background: rgba(249, 115, 22, 0.18);
+}
+
+.ppt-layer-index {
+  min-width: 22px;
+  height: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.ppt-layer-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ppt-layer-order {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: rgba(17, 24, 39, 0.6);
+}
+
+:root[data-theme="dark"] .ppt-layer-order {
+  color: rgba(250, 250, 249, 0.62);
+}
+
+.ppt-presenter-hud {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(9, 9, 12, 0.66);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  padding: 12px;
+  z-index: 10;
+}
+
+.ppt-presenter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ppt-presenter-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(250, 250, 249, 0.9);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ppt-presenter-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ppt-presenter-btn {
+  height: 32px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(250, 250, 249, 0.94);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.ppt-presenter-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.ppt-presenter-btn.danger {
+  border-color: rgba(248, 113, 113, 0.48);
+  color: rgba(254, 202, 202, 0.96);
+}
+
+.ppt-presenter-grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 12px;
+}
+
+.ppt-presenter-card {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  min-height: 116px;
+}
+
+.ppt-presenter-card-title {
+  font-size: 11px;
+  font-weight: 900;
+  color: rgba(226, 232, 240, 0.92);
+  letter-spacing: 0.03em;
+  margin-bottom: 8px;
+}
+
+.ppt-presenter-notes-content {
+  white-space: pre-wrap;
+  font-size: 12px;
+  line-height: 1.45;
+  color: rgba(248, 250, 252, 0.9);
+  max-height: 140px;
+  overflow: auto;
+}
+
+.ppt-presenter-next-thumb {
+  width: 240px;
+  height: 136px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #ffffff;
+  position: relative;
+}
+
+.ppt-presenter-next-canvas {
+  position: absolute;
+  inset: 0;
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.ppt-presenter-end {
+  font-size: 12px;
+  color: rgba(250, 250, 249, 0.82);
+}
+
+@media (max-width: 880px) {
+  .ppt-presenter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ppt-presenter-next-thumb {
+    width: min(240px, 100%);
+  }
+}
+
+.ppt-stage-page-indicator {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.ppt-stage-page-indicator.minimal {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  color: rgba(17, 24, 39, 0.72);
+}
+
+.ppt-stage-page-indicator.pill {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  font-size: 12px;
+  font-weight: 900;
+  color: rgba(17, 24, 39, 0.84);
+  backdrop-filter: blur(10px);
+}
+
+.ppt-stage-page-indicator.progress {
+  min-width: 110px;
+  padding: 8px 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  font-size: 11px;
+  font-weight: 900;
+  color: rgba(17, 24, 39, 0.84);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ppt-stage-page-indicator-progress-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: rgba(249, 115, 22, 0.22);
+}
+
+.ppt-stage-page-indicator.progress span {
+  position: relative;
+  z-index: 1;
+}
+
+:root[data-theme="dark"] .ppt-stage-page-indicator.minimal {
+  color: rgba(250, 250, 249, 0.74);
+}
+
+:root[data-theme="dark"] .ppt-stage-page-indicator.pill,
+:root[data-theme="dark"] .ppt-stage-page-indicator.progress {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 22, 26, 0.78);
+  color: rgba(250, 250, 249, 0.9);
+}
+
+.ppt-stage.background-selected {
+  outline: 2px solid rgba(249, 115, 22, 0.75);
+  outline-offset: 0;
+}
+
+.ppt-stage.inserting {
+  cursor: crosshair;
+}
+
+.ppt-el {
+  position: absolute;
+  user-select: none;
+  touch-action: none;
+}
+
+.ppt-el-text,
+.ppt-text-editor {
+  padding: 10px 12px;
+  line-height: 1.25;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow: hidden;
+}
+
+.ppt-el-text.selected {
+  outline: 2px solid rgba(249, 115, 22, 0.75);
+  outline-offset: 0;
+}
+
+.ppt-el-shape {
+  border-style: solid;
+  border-radius: 10px;
+}
+
+.ppt-el-shape.ellipse {
+  border-radius: 999px;
+}
+
+.ppt-el-shape.selected,
+.ppt-el-triangle.selected,
+.ppt-el-table.selected,
+.ppt-el-pen.selected {
+  outline: 2px solid rgba(249, 115, 22, 0.75);
+  outline-offset: 0;
+}
+
+.ppt-el-image {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.ppt-el-embed {
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f172a, #1f2937);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.ppt-el-embed.selected {
+  outline: 2px solid rgba(249, 115, 22, 0.75);
+  outline-offset: 0;
+}
+
+.ppt-el-embed-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ppt-el-embed-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ppt-el-embed-fallback-title {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.ppt-el-embed-overlay {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.52);
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 11px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ppt-el-image.selected {
+  outline: 2px solid rgba(249, 115, 22, 0.75);
+  outline-offset: 0;
+}
+
+.ppt-el-image-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.ppt-el-line {
+  overflow: visible;
+}
+
+.ppt-el-line.selected {
+  outline: 2px solid rgba(249, 115, 22, 0.35);
+}
+
+.ppt-selection-box {
+  position: absolute;
+  border: 2px solid rgba(249, 115, 22, 0.8);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.ppt-guide-line {
+  position: absolute;
+  pointer-events: none;
+  z-index: 4;
+  background: rgba(99, 102, 241, 0.85);
+  box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.18);
+}
+
+.ppt-guide-line.vertical {
+  top: 0;
+  bottom: 0;
+  width: 2px;
+}
+
+.ppt-guide-line.horizontal {
+  left: 0;
+  right: 0;
+  height: 2px;
+}
+
+.ppt-position-hint {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.82);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+  z-index: 5;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(14px);
+}
+
+:root[data-theme="dark"] .ppt-position-hint {
+  background: rgba(250, 250, 249, 0.12);
+  color: rgba(250, 250, 249, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ppt-resize-handle {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  background: #FFFFFF;
+  border: 2px solid rgba(249, 115, 22, 0.9);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+  cursor: nwse-resize;
+}
+
+.ppt-resize-handle.ne,
+.ppt-resize-handle.sw {
+  cursor: nesw-resize;
+}
+
+.ppt-line-handle {
+  position: absolute;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 2px solid rgba(249, 115, 22, 0.9);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+  cursor: grab;
+}
+
+.ppt-line-handle:active {
+  cursor: grabbing;
+}
+
+.ppt-text-editor {
+  position: absolute;
+  resize: none;
+  border: 2px solid rgba(249, 115, 22, 0.9);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.96);
+  outline: none;
+  z-index: 4;
+}
+
+.ppt-text-editor:focus {
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.25);
+}
+
+.ppt-editor-empty {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+}
+
+.ppt-editor-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ppt-editor-subtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.35;
+  max-width: 520px;
+  text-align: center;
+}

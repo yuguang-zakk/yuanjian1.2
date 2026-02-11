@@ -1,0 +1,59 @@
+{
+  "pdfPath": "/Users/zakk/Documents/yunjian/pdfviewer/localfolder/prml-web-sol-2009-09-08.pdf",
+  "updatedAt": 1770706380020,
+  "annotations": {
+    "3": [
+      {
+        "id": "1770706366611-s1i78alix",
+        "pageNumber": 3,
+        "type": "text",
+        "strokes": [],
+        "color": "#111827",
+        "textBox": {
+          "x": 49.56398881866792,
+          "y": 72.3140495867768,
+          "width": 275.9066601847351,
+          "height": 121.52260573650949,
+          "text": "",
+          "style": {
+            "backgroundColor": "#FFFFFF",
+            "textColor": "#111827",
+            "fontFamily": "Nunito",
+            "fontSize": 16,
+            "rounded": false,
+            "framed": true
+          }
+        },
+        "createdAt": 1770706366611,
+        "updatedAt": 1770706376505
+      }
+    ],
+    "5": [
+      {
+        "id": "1770666418668-9nl0dwq2z",
+        "pageNumber": 5,
+        "type": "text",
+        "strokes": [],
+        "color": "#111827",
+        "textBox": {
+          "x": 310.75963466250835,
+          "y": 548.0062374693696,
+          "width": 220,
+          "height": 96,
+          "text": "",
+          "style": {
+            "backgroundColor": "#FFFFFF",
+            "textColor": "#111827",
+            "fontFamily": "Nunito",
+            "fontSize": 15,
+            "rounded": true,
+            "framed": true
+          }
+        },
+        "createdAt": 1770666418668,
+        "updatedAt": 1770666418668
+      }
+    ]
+  },
+  "highlights": {}
+}

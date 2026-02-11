@@ -1,0 +1,513 @@
+{
+  "id": "a7231cbc-dbe9-4b51-ac13-9babf4c649ba",
+  "title": "letsgo",
+  "createdAt": 1770188518119,
+  "updatedAt": 1770724255166,
+  "snapshot": {
+    "type": "page",
+    "meta": {
+      "id": "a7231cbc-dbe9-4b51-ac13-9babf4c649ba",
+      "title": "letsgo",
+      "createDate": 1770188518172,
+      "tags": []
+    },
+    "blocks": {
+      "type": "block",
+      "id": "C9BhbG2vrC",
+      "flavour": "affine:page",
+      "version": 2,
+      "props": {
+        "title": {
+          "$blocksuite:internal:text$": true,
+          "delta": [
+            {
+              "insert": "letsgo"
+            }
+          ]
+        }
+      },
+      "children": [
+        {
+          "type": "block",
+          "id": "qFtGJoy8hC",
+          "flavour": "affine:surface",
+          "version": 5,
+          "props": {
+            "elements": {}
+          },
+          "children": []
+        },
+        {
+          "type": "block",
+          "id": "gD39RRsINk",
+          "flavour": "affine:note",
+          "version": 1,
+          "props": {
+            "xywh": "[0, 0, 800, 92]",
+            "background": {
+              "dark": "#252525",
+              "light": "#ffffff"
+            },
+            "index": "a0",
+            "lockedBySelf": false,
+            "hidden": false,
+            "displayMode": "both",
+            "edgeless": {
+              "style": {
+                "borderRadius": 8,
+                "borderSize": 4,
+                "borderStyle": "none",
+                "shadowType": "--affine-note-shadow-box"
+              }
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "jViSA9qV7H",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h1",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "Phase 5 Feature Demo"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "h05cQa60up",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "1. The Callout Block"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "TyFBA1f7Pr",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "💡 "
+                    },
+                    {
+                      "insert": "Information Callout",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "F36WqFRPzm",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "This is a standard info box. In Notion, you can click the icon to change it or change the background color to turn it into a \"Warning\" (yellow) or \"Error\" (red) style."
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "NLFHqJcf7T",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "2. The Code Block"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "c1US0a7xpn",
+              "flavour": "affine:code",
+              "version": 1,
+              "props": {
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "# This is a Code Block with a Language Label (Python)\ndefrobot_logic(sensor_input):\n    if sensor_input == \"obstacle\":\n        return \"STOP\"\n    else:\n        return \"CONTINUE\"\n"
+                    }
+                  ]
+                },
+                "language": "python",
+                "wrap": false,
+                "caption": ""
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "lAim-sl59l",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "3. The Table Block"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "u6467NlHVm",
+              "flavour": "affine:table",
+              "version": 1,
+              "props": {
+                "rows": {
+                  "ZaBOGP96Ke": {
+                    "rowId": "ZaBOGP96Ke",
+                    "order": "a00LjVNhgcf7eUyzG5yGp4on6SLXZwFD5Bf"
+                  },
+                  "Gua2X6mAUt": {
+                    "rowId": "Gua2X6mAUt",
+                    "order": "a10JoQ5xj1HDA4Wrb5ENZboLMvijWnJZn9S"
+                  },
+                  "TK-6hlwGWk": {
+                    "rowId": "TK-6hlwGWk",
+                    "order": "a204vYi2UnWY3g7ekhYjjo2fbxqDrhLJfoI"
+                  },
+                  "XTz1n1dnxV": {
+                    "rowId": "XTz1n1dnxV",
+                    "order": "a30dabwc6AoBiGhPsDeysxF8FtrUoAzt3yu"
+                  }
+                },
+                "columns": {
+                  "_yA7dRFiuP": {
+                    "columnId": "_yA7dRFiuP",
+                    "order": "a00zHgKTkN7UGPb8ScbmcKamvRTVzjqmxeW",
+                    "width": 141.73642186501647
+                  },
+                  "mLGGRCrnE-": {
+                    "columnId": "mLGGRCrnE-",
+                    "order": "a10wXwjlAltB5614AG9NfKTEaXBSKtXmDxJ"
+                  },
+                  "tf31t7VcLy": {
+                    "columnId": "tf31t7VcLy",
+                    "order": "a20H9XItGHKyvguPV6DDMpp7TR1PeEcMXsc"
+                  }
+                },
+                "cells": {
+                  "ZaBOGP96Ke:_yA7dRFiuP": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    }
+                  },
+                  "ZaBOGP96Ke:mLGGRCrnE-": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    }
+                  },
+                  "ZaBOGP96Ke:tf31t7VcLy": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    }
+                  },
+                  "Gua2X6mAUt:_yA7dRFiuP": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "Basic Table"
+                        }
+                      ]
+                    }
+                  },
+                  "Gua2X6mAUt:mLGGRCrnE-": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "Implemented"
+                        }
+                      ]
+                    }
+                  },
+                  "Gua2X6mAUt:tf31t7VcLy": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "High"
+                        }
+                      ]
+                    }
+                  },
+                  "TK-6hlwGWk:_yA7dRFiuP": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "Language Label"
+                        }
+                      ]
+                    }
+                  },
+                  "TK-6hlwGWk:mLGGRCrnE-": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "Implemented"
+                        }
+                      ]
+                    }
+                  },
+                  "TK-6hlwGWk:tf31t7VcLy": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "Medium"
+                        }
+                      ]
+                    }
+                  },
+                  "XTz1n1dnxV:_yA7dRFiuP": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "Callout Styles"
+                        }
+                      ]
+                    }
+                  },
+                  "XTz1n1dnxV:mLGGRCrnE-": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "In Progress"
+                        }
+                      ]
+                    }
+                  },
+                  "XTz1n1dnxV:tf31t7VcLy": {
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "Low"
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "2_ehbKiily",
+              "flavour": "affine:divider",
+              "version": 1,
+              "props": {},
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "iVUGVA-F6B",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "What to look for in Notion vs. AFFiNE:"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "5BU0tjoWqk",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "The Callout:",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": " In Notion, try clicking the "
+                    },
+                    {
+                      "insert": "six-dot handle",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": " on the left of the callout. You can change the \"Color\" to \"Yellow Background\"—this is exactly what the roadmap meant by \"3–4 styles.\""
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "MXUJ99HJv_",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "The Code Block:",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": " Look at the bottom right or top right of the code box. You’ll see \"Python.\" Click it, and you can change it to "
+                    },
+                    {
+                      "insert": "C++",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": " or "
+                    },
+                    {
+                      "insert": "Javascript",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": ". Notice how the colors of the words change (Syntax Highlighting)."
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "VR9Um2pSgY",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "The Table:",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": " Hover over the table and you’ll see \"plus\" signs to add rows/columns. This is a \"Basic\" table because it doesn't have the \"Database\" features (like sorting or filtering) that Notion is famous for."
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "BSjSie46QS",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": []
+                },
+                "collapsed": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "yjsUpdate": null
+}

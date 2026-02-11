@@ -1,0 +1,54 @@
+{
+  "scenario": "zoom-trace-replay",
+  "message": "DOCTOR zoom-trace-replay: failed Error: Timed out waiting for slow-pinch-in-out snapshot release",
+  "traceSet": "default",
+  "traceName": null,
+  "failedAssertionId": null,
+  "timestamp": "2026-02-10T08:16:25.541Z",
+  "results": [
+    {
+      "scenario": "zoom",
+      "ok": true,
+      "durationMs": 9776,
+      "warnings": [],
+      "marker": "DOCTOR zoom: ok"
+    },
+    {
+      "scenario": "zoom-continuous",
+      "ok": true,
+      "durationMs": 22009,
+      "warnings": [],
+      "marker": "DOCTOR zoom-continuous: ok {\"worstVisibleHoleRatio\":0,\"worstMidReleaseFrameDiff\":0,\"worstFinalReleaseFrameDiff\":0,\"worstPostCommitPanHoleRatio\":0,\"driftAtFirstExposedFramePx\":0,\"maxCorrectionAmplitudePx\":0,\"correctionSettleMs\":19.5,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":19.5,\"revealEdgeSamples\":11,\"revealEdgeEvaluatedWindows\":3,\"revealEdgePeakGeometryMismatchPx\":0,\"snapbackDetected\":false,\"worstPostReleaseRightDrift\":0,\"worstPostReleaseRightDriftMs\":0,\"worstPostReleaseGeometryMismatchPx\":0,\"worstPostReleaseGeometryMismatchMs\":0,\"worstPostReleaseSettleMs\":379.1,\"worstAnnotationDriftPx\":0,\"worstAnnotationDriftMs\":0,\"worstAnnotationHiddenMs\":0,\"midReleaseFrameSamples\":10,\"finalReleaseFrameSamples\":13,\"midReleaseFrameSpikeStreak\":0,\"finalReleaseFrameSpikeStreak\":0,\"midReleaseMs\":0.2,\"finalReleaseMs\":0.1}"
+    },
+    {
+      "scenario": "zoom-reveal-edge",
+      "ok": true,
+      "durationMs": 23689,
+      "warnings": [],
+      "marker": "DOCTOR zoom-reveal-edge: ok {\"revealEdgeSamples\":12,\"driftAtFirstExposedFramePx\":0,\"maxCorrectionAmplitudePx\":0,\"correctionSettleMs\":0,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":0,\"revealEdgeEvaluatedWindows\":2,\"peakRevealGeometryMismatchPx\":0,\"snapbackDetected\":false}"
+    },
+    {
+      "scenario": "zoom-toolbar",
+      "ok": true,
+      "durationMs": 12559,
+      "warnings": [],
+      "marker": "DOCTOR zoom-toolbar: ok"
+    },
+    {
+      "scenario": "zoom-perf",
+      "ok": true,
+      "durationMs": 12845,
+      "warnings": [],
+      "marker": "DOCTOR zoom-perf: ok {\"metrics\":{\"durationMs\":3485,\"frameCount\":374,\"meanFrameMs\":8.968983957219253,\"p95FrameMs\":8.5,\"p99FrameMs\":25,\"worstFrameMs\":33.399999999999636,\"longFrames\":9,\"veryLongFrames\":1,\"longFrameRate\":0.02406417112299465},\"queueStats\":{\"queueLength\":0,\"activeJobs\":0,\"byPriority\":{\"0\":0,\"1\":0,\"2\":0,\"3\":0},\"preloadPlan\":{\"currentScale\":1,\"nearestPreset\":1,\"adjacentScales\":[0.9],\"timestamp\":1770711367982}},\"tileCount\":8}"
+    },
+    {
+      "scenario": "zoom-trace-replay",
+      "ok": false,
+      "durationMs": 16516,
+      "warnings": [
+        "console errors: 1"
+      ],
+      "marker": "DOCTOR zoom-trace-replay: failed Error: Timed out waiting for slow-pinch-in-out snapshot release"
+    }
+  ]
+}

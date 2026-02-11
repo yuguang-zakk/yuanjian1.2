@@ -1,0 +1,886 @@
+/* Zoom Container */
+.zoom-outer-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  /* Transparent so the card background shows through */
+  background-color: transparent;
+  touch-action: none;
+}
+
+/* New inline-transform layer used by ZoomContainer */
+.zoom-layer {
+  backface-visibility: hidden;
+  transform-origin: top left;
+}
+
+/* Viewport snapshot overlay during zoom */
+.zoom-snapshot-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 5;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 60ms linear;
+}
+
+.zoom-snapshot-overlay[data-overlay-mode="stale"] {
+  transition: none;
+}
+
+.zoom-snapshot-overlay[data-active="true"] {
+  opacity: 1;
+  visibility: visible;
+}
+
+.zoom-snapshot-overlay[data-overlay-mode="gesture"] {
+  transition: opacity 140ms ease-out;
+  will-change: transform, opacity;
+}
+
+.zoom-snapshot-overlay[data-overlay-mode="gesture"][data-active="true"] {
+  opacity: 1;
+  transition: none;
+}
+
+.zoom-snapshot-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  backface-visibility: hidden;
+  will-change: transform;
+  transform-origin: 0 0;
+}
+
+/* Hide the ENTIRE zoom-layer during snapshot so no intermediate layout states
+   (page shadows, backgrounds, centering shifts) are visible while the frozen
+   snapshot bitmap covers the viewport. */
+.pdf-viewer-content[data-gesture-snapshot="true"] .zoom-layer {
+  visibility: visible;
+  opacity: 0;
+  transition: opacity 0ms;
+}
+
+.pdf-viewer-content[data-gesture-snapshot-releasing="true"] .zoom-layer {
+  opacity: 1;
+  transition: opacity 140ms ease-out;
+}
+
+/* Gesture stale layer must fully mask the live layer while commit/layout runs,
+   otherwise mixed old/new frames cause visible discontinuity. */
+
+/* Animator wrapper for button zoom (animate-then-commit) */
+.animator-layer {
+  transform-origin: top left;
+  will-change: transform;
+}
+
+/* Virtualized List */
+.virtualized-list {
+  /* Hide native scrollbars (custom floating scrollbar handles UI) */
+  scrollbar-width: none;
+  scrollbar-color: transparent transparent;
+  scrollbar-gutter: stable both-edges;
+  /* Ensure touch gestures are handled by JS gesture handlers */
+  touch-action: none;
+  /* Prevent browser scroll anchoring from fighting zoom commit centering. */
+  overflow-anchor: none;
+}
+
+.virtualized-list:hover,
+.virtualized-list:active {
+  scrollbar-color: transparent transparent;
+}
+
+.virtualized-list::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.virtualized-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.virtualized-list::-webkit-scrollbar-thumb {
+  background-color: transparent;
+}
+
+.virtualized-list:hover::-webkit-scrollbar-thumb,
+.virtualized-list:active::-webkit-scrollbar-thumb {
+  background-color: transparent;
+}
+
+.virtualized-list::-webkit-scrollbar-thumb:hover {
+  background-color: transparent;
+}
+
+/* Page Wrapper */
+.page-wrapper {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  overflow-anchor: none;
+}
+
+.page-container {
+  position: relative;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  /* Keep exact PDF pixel width; never let flexbox shrink pages to viewport width. */
+  flex: 0 0 auto;
+  /* Center pages horizontally; allows horizontal scroll when wider than viewport */
+  margin: 0 auto;
+  overflow-anchor: none;
+}
+
+.page-preview-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  image-rendering: pixelated;
+  backface-visibility: hidden;
+}
+
+.page-container .react-pdf__Page__textContent {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: auto;
+}
+
+.comment-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 24;
+}
+
+.text-annotation-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 22;
+}
+
+.text-annotation-item {
+  position: absolute;
+  display: flex;
+  align-items: stretch;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.2);
+  overflow: visible;
+}
+
+.text-annotation-item.selected {
+  outline: 2px solid rgba(14, 165, 233, 0.9);
+  outline-offset: 1px;
+}
+
+.text-annotation-item.select-mode {
+  cursor: move;
+}
+
+.text-annotation-drag {
+  width: 18px;
+  border: none;
+  border-right: 1px solid rgba(15, 23, 42, 0.18);
+  background: rgba(15, 23, 42, 0.06);
+  color: rgba(15, 23, 42, 0.55);
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.16s ease;
+}
+
+.text-annotation-item.selected .text-annotation-drag {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.text-annotation-drag:active {
+  cursor: grabbing;
+}
+
+.text-annotation-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  border: none;
+  resize: none;
+  outline: none;
+  padding: 10px;
+  background: transparent;
+  line-height: 1.35;
+}
+
+.text-annotation-resize-handle {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border: 1px solid rgba(15, 23, 42, 0.44);
+  border-radius: 2px;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.28);
+  z-index: 4;
+}
+
+.text-annotation-resize-handle-nw {
+  top: 0;
+  left: 0;
+  cursor: nwse-resize;
+}
+
+.text-annotation-resize-handle-ne {
+  top: 0;
+  right: 0;
+  cursor: nesw-resize;
+}
+
+.text-annotation-resize-handle-sw {
+  bottom: 0;
+  left: 0;
+  cursor: nesw-resize;
+}
+
+.text-annotation-resize-handle-se {
+  bottom: 0;
+  right: 0;
+  cursor: nwse-resize;
+}
+
+.text-annotation-resize-handle-n {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: ns-resize;
+}
+
+.text-annotation-resize-handle-s {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: ns-resize;
+}
+
+.text-annotation-resize-handle-e {
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: ew-resize;
+}
+
+.text-annotation-resize-handle-w {
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: ew-resize;
+}
+
+.comment-anchor {
+  position: absolute;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  pointer-events: auto;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.comment-anchor-highlight {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+  transition: opacity 0.16s ease, transform 0.16s ease, filter 0.16s ease;
+}
+
+.comment-anchor-underline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border: none;
+  border-radius: 2px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    currentColor 0 4px,
+    transparent 4px 6px
+  );
+  background-repeat: repeat-x;
+  background-size: auto 1px;
+  background-position: center;
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+
+.comment-anchor:hover .comment-anchor-highlight,
+.comment-anchor:focus-visible .comment-anchor-highlight,
+.comment-anchor.active .comment-anchor-highlight {
+  opacity: 1 !important;
+  filter: saturate(1.12);
+  transform: translateY(-0.5px);
+}
+
+.comment-anchor:hover .comment-anchor-underline,
+.comment-anchor:focus-visible .comment-anchor-underline,
+.comment-anchor.active .comment-anchor-underline {
+  transform: translateY(-0.25px);
+  filter: saturate(1.1);
+}
+
+.comment-popover {
+  position: absolute;
+  z-index: 30;
+  pointer-events: auto;
+  background: #ffffff;
+  border: 1px solid rgba(30, 41, 59, 0.14);
+  border-radius: 14px;
+  box-shadow: 0 18px 34px rgba(15, 23, 42, 0.24);
+  color: #0f172a;
+  padding: 10px;
+  overflow: hidden;
+  line-height: 1.45;
+  font-size: 13px;
+}
+
+.comment-popover.view {
+  width: min(420px, calc(100% - 16px));
+  min-width: 220px;
+}
+
+.comment-popover.edit {
+  width: min(560px, calc(100% - 16px));
+  min-width: 280px;
+}
+
+.comment-popover-content {
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 2px 2px 4px;
+}
+
+.comment-popover-editor {
+  width: 100%;
+  min-height: 170px;
+  max-height: calc(80vh - 160px);
+  border: none;
+  border-radius: 0;
+  overflow: auto;
+  background: #ffffff;
+}
+
+.comment-editor-container {
+  width: 100%;
+  height: 100%;
+  min-height: 170px;
+  overflow: auto;
+  --affine-paragraph-space: 4px;
+  --affine-paragraph-margin: 2px 0;
+  --affine-line-height: 1.5;
+}
+
+.comment-editor-container affine-editor-container {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.comment-editor-container affine-editor-container,
+.comment-editor-container editor-host,
+.comment-editor-container .affine-page-viewport {
+  --affine-paragraph-space: 4px;
+  --affine-paragraph-margin: 2px 0;
+  --affine-line-height: 1.5;
+}
+
+.comment-editor-container .affine-page-viewport {
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.comment-editor-container .playground-page-editor-container {
+  padding: 0 !important;
+}
+
+.comment-editor-container doc-title,
+.comment-editor-container [data-block-is-title='true'] {
+  display: none !important;
+}
+
+.comment-editor-container editor-host:focus,
+.comment-editor-container editor-host:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.comment-popover::-webkit-scrollbar,
+.comment-editor-container::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.comment-popover::-webkit-scrollbar-thumb,
+.comment-editor-container::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.45);
+  border-radius: 999px;
+}
+
+/* Hide text layer during zoom - instant, no transition */
+.pdf-viewer-content[data-gesture-zooming="true"] .react-pdf__Page__textContent,
+.page-container[data-zooming="true"] .react-pdf__Page__textContent,
+.page-container[data-resizing="true"] .react-pdf__Page__textContent {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+
+.page-container[data-zooming="false"] .react-pdf__Page__textContent {
+  visibility: visible;
+}
+
+.pdf-viewer .react-pdf__Page__textContent,
+.pdf-viewer .react-pdf__Page__textContent * {
+  user-select: text;
+}
+
+/* PDF Page */
+.pdf-page {
+  display: block;
+}
+
+.pdf-page canvas {
+  display: block;
+  /* Prevent layout thrashing */
+  contain: layout style paint;
+}
+
+.page-container[data-has-backup="true"] .react-pdf__Page__canvas {
+  opacity: 0;
+}
+
+/* Tile-based rendering mode: hide react-pdf bitmap only once tile content exists.
+   Before that, keep react-pdf canvas visible as a warm fallback to avoid blank flashes. */
+.pdf-page-tiles-mode.tiles-ready canvas {
+  display: none !important;
+}
+
+/* During active gesture, keep the react-pdf bitmap only until center tiles
+   for the current interaction scale are ready. */
+.pdf-viewer-content[data-gesture-zooming="true"] .page-container[data-tiles-center-ready="false"] .pdf-page-tiles-mode canvas {
+  display: block !important;
+  opacity: 0.92;
+}
+
+.pdf-viewer-content[data-visual-transform="true"] .page-container[data-tiles-center-ready="false"] .pdf-page-tiles-mode canvas {
+  display: block !important;
+  opacity: 0.92;
+}
+
+/* Per-page fallback guard: if global zoom attrs lag for any reason, keep a
+   full-page bitmap visible while that page is actively zooming and its center
+   tiles are not ready yet. */
+/* If the low-res preview isn't ready yet, keep the react-pdf bitmap visible
+   to avoid blank gaps during the pinch stretch. */
+.page-container[data-zooming="true"][data-preview-ready="false"] .pdf-page-tiles-mode canvas {
+  display: block !important;
+  opacity: 0.94;
+  pointer-events: none;
+}
+
+.pdf-viewer-content[data-post-commit-pan="true"] .page-container[data-commit-fallback="true"] .pdf-page-tiles-mode.tiles-ready canvas {
+  display: block !important;
+  opacity: 0.92;
+}
+
+
+/* Tile grid container */
+.tile-grid {
+  /* Smooth rendering */
+  image-rendering: auto;
+}
+
+/* Loading and Error States */
+.page-loading,
+.page-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background-color: #f5f5f5;
+  color: #666;
+  font-size: 14px;
+}
+
+.page-error {
+  color: #d32f2f;
+}
+
+/* PDF Viewer Container */
+.pdf-viewer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.pdf-viewer-content {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+  contain: paint;
+}
+
+.comment-edit-backdrop-local {
+  position: absolute;
+  inset: 0;
+  z-index: 29;
+  border: none;
+  margin: 0;
+  padding: 0;
+  cursor: default;
+  background: rgba(232, 239, 248, 0.24);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+/* Empty State */
+.pdf-viewer-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background-color: transparent;
+  color: #333;
+}
+
+.pdf-viewer-empty h2 {
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+.pdf-viewer-empty p {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 24px;
+}
+
+.open-file-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #0066cc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.open-file-button:hover {
+  background-color: #1976d2;
+}
+
+.open-file-button:active {
+  background-color: #1565c0;
+}
+
+/* Loading Overlay */
+.loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+  font-size: 18px;
+  z-index: 100;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-right: 16px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Floating Card Layout */
+.app-shell {
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding: 8px;
+}
+
+.pdf-card {
+  width: 100%;
+  height: 100%;
+  max-width: 1100px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  box-shadow: none;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.pdf-scrollbar {
+  position: fixed;
+  top: 12px;
+  right: 4px;
+  width: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  z-index: 2000;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pdf-scrollbar-thumb {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.12);
+  background-clip: padding-box;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.pdf-scrollbar:hover {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.06);
+}
+
+.pdf-scrollbar:hover .pdf-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.style-window {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  width: min(720px, calc(100% - 36px));
+  max-height: 220px;
+  overflow: auto;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+  transform: translate(-50%, calc(100% + 14px));
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.24s ease, opacity 0.24s ease;
+  z-index: 28;
+}
+
+.style-window.open {
+  transform: translate(-50%, 0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.highlight-settings-panel,
+.comment-settings-panel,
+.pen-style-window,
+.annotation-style-window {
+  width: min(420px, calc(100% - 36px));
+}
+
+.text-style-window {
+  width: min(560px, calc(100% - 36px));
+}
+
+.highlight-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1A1A1A;
+}
+
+.highlight-panel-subtitle {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.highlight-delete-btn {
+  border: none;
+  background: rgba(220, 38, 38, 0.12);
+  color: #B91C1C;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.highlight-delete-btn:hover {
+  background: rgba(220, 38, 38, 0.2);
+}
+
+.highlight-panel-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #3A3A3A;
+}
+
+.highlight-panel-row label {
+  font-weight: 500;
+}
+
+.highlight-style-toggle {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.comment-style-toggle {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.highlight-style-btn {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+  color: #333;
+  font-size: 11px;
+  padding: 6px 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.highlight-style-btn.active {
+  background: #111827;
+  color: #fff;
+  border-color: #111827;
+}
+
+.style-select {
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  padding: 0 8px;
+  font-size: 12px;
+}
+
+.text-style-toggle-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.style-tip {
+  font-size: 11px;
+  color: #4b5563;
+}
+
+.highlight-color-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.highlight-color-inputs input[type='color'] {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.highlight-hex {
+  flex: 1;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  padding: 0 8px;
+  font-size: 12px;
+}
+
+.highlight-swatch-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.highlight-swatch {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.highlight-swatch.active {
+  border-color: #111;
+}
+
+.highlight-slider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.highlight-slider input[type='range'] {
+  flex: 1;
+}
+
+.highlight-slider span {
+  font-size: 11px;
+  color: #4D4D52;
+  min-width: 44px;
+  text-align: right;
+}
+
+.highlight-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.highlight-preview-bar {
+  width: 100%;
+  border-radius: 6px;
+}

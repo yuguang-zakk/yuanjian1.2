@@ -1,0 +1,21 @@
+{
+  "traceVersion": 1,
+  "name": "mixed-gesture-first-wheel-noise",
+  "deviceClass": "macos-trackpad-mixed",
+  "expectations": {
+    "expectedAuthority": "gesture",
+    "minAbsoluteScaleDelta": 0.05
+  },
+  "events": [
+    { "tMs": 0, "type": "gesturestart", "scale": 1.0, "originXRatio": 0.45, "originYRatio": 0.43, "streamId": "mixed-b" },
+    { "tMs": 16, "type": "gesturechange", "scale": 1.03, "originXRatio": 0.46, "originYRatio": 0.44, "streamId": "mixed-b" },
+    { "tMs": 28, "type": "wheel", "deltaY": -1.3, "originXRatio": 0.46, "originYRatio": 0.44, "modifiers": { "ctrlKey": true }, "streamId": "mixed-b-noise" },
+    { "tMs": 39, "type": "gesturechange", "scale": 1.07, "originXRatio": 0.47, "originYRatio": 0.44, "streamId": "mixed-b" },
+    { "tMs": 53, "type": "wheel", "deltaY": 0.8, "originXRatio": 0.47, "originYRatio": 0.45, "modifiers": { "ctrlKey": true }, "streamId": "mixed-b-noise" },
+    { "tMs": 67, "type": "gesturechange", "scale": 1.12, "originXRatio": 0.48, "originYRatio": 0.45, "streamId": "mixed-b" },
+    { "tMs": 82, "type": "gesturechange", "scale": 1.17, "originXRatio": 0.49, "originYRatio": 0.46, "streamId": "mixed-b" },
+    { "tMs": 101, "type": "wheel", "deltaY": -0.7, "originXRatio": 0.49, "originYRatio": 0.46, "modifiers": { "ctrlKey": true }, "streamId": "mixed-b-noise" },
+    { "tMs": 123, "type": "gesturechange", "scale": 1.21, "originXRatio": 0.50, "originYRatio": 0.46, "streamId": "mixed-b" },
+    { "tMs": 141, "type": "gestureend", "scale": 1.0, "originXRatio": 0.50, "originYRatio": 0.46, "streamId": "mixed-b" }
+  ]
+}

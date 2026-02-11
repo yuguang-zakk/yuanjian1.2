@@ -1,0 +1,40 @@
+[2026-02-10T06:44:40.742Z] [info] http://127.0.0.1:5174/@vite/client:495 [vite] connecting...
+[2026-02-10T06:44:40.757Z] [info] http://127.0.0.1:5174/@vite/client:618 [vite] connected.
+[2026-02-10T06:44:47.457Z] [info] http://127.0.0.1:5174/node_modules/.vite/deps/chunk-USY3PKNG.js?v=dacfab4b:21551 %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+[2026-02-10T06:44:47.656Z] [warn] http://127.0.0.1:5174/node_modules/.vite/deps/chunk-N6WZ6EWO.js?v=dacfab4b:23 Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[2026-02-10T06:44:47.997Z] [warn] node:electron/js2c/renderer_init:2 %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged.
+[2026-02-10T06:44:49.088Z] [info] http://127.0.0.1:5174/node_modules/pdfjs-dist/build/pdf.worker.min.js:22 Warning: Popup annotation has a missing or invalid parent annotation.
+[2026-02-10T06:44:49.089Z] [info] http://127.0.0.1:5174/node_modules/pdfjs-dist/build/pdf.worker.min.js:22 Warning: Popup annotation has a missing or invalid parent annotation.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:49.850Z] [error] http://127.0.0.1:5174/node_modules/.vite/deps/react-pdf.js?v=dacfab4b:19144 Warning: AbortException: TextLayer task cancelled.
+[2026-02-10T06:44:50.634Z] [warn] http://127.0.0.1:5174/src/lib/tiles/CanvasPool.ts:75 [CanvasPool] All canvases in use (109/109), creating temporary canvas
+[2026-02-10T06:44:51.617Z] [error] http://127.0.0.1:5174/src/components/PDFViewer/index.tsx:3139 DOCTOR zoom: failed Error: Viewport jumped pages after gesture zoom (before=46, after=3)

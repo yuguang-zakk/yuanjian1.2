@@ -1,0 +1,173 @@
+/* File Drop Zone - Modern empty state for PDF viewer */
+
+.file-drop-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  padding: 48px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.file-drop-zone:focus {
+  outline: none;
+}
+
+.file-drop-zone:focus-visible .drop-zone-border {
+  border-color: rgba(99, 102, 241, 0.6);
+}
+
+/* Animated dashed border */
+.drop-zone-border {
+  position: absolute;
+  inset: 24px;
+  border: 2px dashed rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  pointer-events: none;
+  transition: all 0.25s ease;
+}
+
+.file-drop-zone:hover .drop-zone-border {
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.file-drop-zone.dragging .drop-zone-border {
+  border-color: rgba(99, 102, 241, 0.6);
+  background: rgba(99, 102, 241, 0.08);
+  animation: border-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes border-pulse {
+  0%, 100% {
+    border-color: rgba(99, 102, 241, 0.4);
+    box-shadow: inset 0 0 20px rgba(99, 102, 241, 0.05);
+  }
+  50% {
+    border-color: rgba(99, 102, 241, 0.7);
+    box-shadow: inset 0 0 30px rgba(99, 102, 241, 0.1);
+  }
+}
+
+/* Content container */
+.drop-zone-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  z-index: 1;
+}
+
+/* Icon styling */
+.drop-zone-icon {
+  width: 88px;
+  height: 88px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  color: #ef4444;
+  transition: all 0.3s ease;
+}
+
+.file-drop-zone:hover .drop-zone-icon {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(239, 68, 68, 0.15);
+}
+
+.file-drop-zone.dragging .drop-zone-icon {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(99, 102, 241, 0.1) 100%);
+  color: #818cf8;
+  transform: scale(1.05);
+}
+
+.drop-zone-icon.pulse {
+  animation: icon-pulse 1s ease-in-out infinite;
+}
+
+@keyframes icon-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+/* Typography */
+.drop-zone-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 8px 0;
+  letter-spacing: -0.02em;
+}
+
+.drop-zone-subtitle {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0 0 24px 0;
+  max-width: 280px;
+  line-height: 1.5;
+}
+
+/* Button */
+.drop-zone-button {
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(8px);
+}
+
+.drop-zone-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.25);
+  transform: translateY(-1px);
+}
+
+.drop-zone-button:active {
+  transform: translateY(0);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .file-drop-zone {
+    padding: 24px;
+  }
+
+  .drop-zone-border {
+    inset: 12px;
+  }
+
+  .drop-zone-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+  }
+
+  .drop-zone-icon svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .drop-zone-title {
+    font-size: 18px;
+  }
+
+  .drop-zone-subtitle {
+    font-size: 13px;
+  }
+}

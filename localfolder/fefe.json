@@ -1,0 +1,751 @@
+{
+  "id": "8325bae8-3057-4f73-8eaf-98301ea42873",
+  "title": "fefe",
+  "createdAt": 1770193240632,
+  "updatedAt": 1770663449716,
+  "snapshot": {
+    "type": "page",
+    "meta": {
+      "id": "8325bae8-3057-4f73-8eaf-98301ea42873",
+      "title": "fefe",
+      "createDate": 1770193240661,
+      "tags": []
+    },
+    "blocks": {
+      "type": "block",
+      "id": "5AC6dBTmez",
+      "flavour": "affine:page",
+      "version": 2,
+      "props": {
+        "title": {
+          "$blocksuite:internal:text$": true,
+          "delta": [
+            {
+              "insert": "fefe"
+            }
+          ]
+        }
+      },
+      "children": [
+        {
+          "type": "block",
+          "id": "KTzHCL7O2V",
+          "flavour": "affine:surface",
+          "version": 5,
+          "props": {
+            "elements": {}
+          },
+          "children": []
+        },
+        {
+          "type": "block",
+          "id": "0jwqANibis",
+          "flavour": "affine:note",
+          "version": 1,
+          "props": {
+            "xywh": "[0, 0, 800, 92]",
+            "background": {
+              "dark": "#252525",
+              "light": "#ffffff"
+            },
+            "index": "a0",
+            "lockedBySelf": false,
+            "hidden": false,
+            "displayMode": "both",
+            "edgeless": {
+              "style": {
+                "borderRadius": 8,
+                "borderSize": 4,
+                "borderStyle": "none",
+                "shadowType": "--affine-note-shadow-box"
+              }
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "5KmpX7InO4",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h2",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "第一层：阅读载体层（基础设施）"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "C0K3DWB_I6",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": " 步骤分析",
+                      "attributes": {
+                        "link": "https://www.notion.so/2e0ec948734c8015a384ed48c79bb34a?pvs=21"
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "W02iBy20UT",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "你最底层解决的问题是："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "CRqwlORVMj",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "“我如何在 Mac 上顺滑地读一篇 PDF / 文档？”"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "GQpL5PFRaA",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "这一层你已经做了非常清晰的决策："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "3C7GElQoFD",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "做 "
+                    },
+                    {
+                      "insert": "Mac 原生 App",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "Fo7qC3zDTG",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "自己掌控 PDF Viewer（基于系统能力）"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "vGDqr0e1f-",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "像 Preview 一样轻、快、稳"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "wZO90u76I6",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "支持： "
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "1IEPhygazj",
+                  "flavour": "affine:list",
+                  "version": 1,
+                  "props": {
+                    "type": "bulleted",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "打开文件"
+                        }
+                      ]
+                    },
+                    "checked": false,
+                    "collapsed": false,
+                    "order": null
+                  },
+                  "children": []
+                },
+                {
+                  "type": "block",
+                  "id": "oufx_GjxLP",
+                  "flavour": "affine:list",
+                  "version": 1,
+                  "props": {
+                    "type": "bulleted",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "缩放 / 滚动"
+                        }
+                      ]
+                    },
+                    "checked": false,
+                    "collapsed": false,
+                    "order": null
+                  },
+                  "children": []
+                },
+                {
+                  "type": "block",
+                  "id": "iHxE62UwLV",
+                  "flavour": "affine:list",
+                  "version": 1,
+                  "props": {
+                    "type": "bulleted",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "跳页"
+                        }
+                      ]
+                    },
+                    "checked": false,
+                    "collapsed": false,
+                    "order": null
+                  },
+                  "children": []
+                },
+                {
+                  "type": "block",
+                  "id": "56MEn4BzXo",
+                  "flavour": "affine:list",
+                  "version": 1,
+                  "props": {
+                    "type": "bulleted",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "搜索 / 定位"
+                        }
+                      ]
+                    },
+                    "checked": false,
+                    "collapsed": false,
+                    "order": null
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "id": "QCMPmCZNSd",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "👉 "
+                    },
+                    {
+                      "insert": "这一层的意义不是功能，而是“控制权”",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "VkyV5bFENN",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "你只有掌控了阅读现场，后面的 AI 才有用武之地。"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "2m7wRd-qhS",
+              "flavour": "affine:divider",
+              "version": 1,
+              "props": {},
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "GMAk6OBzQv",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h2",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "第二层：结构化标注层（人类理解的外化）"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "IQUV6jDv7q",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "在阅读之上，你加的不是“随便写写的笔记”，而是："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "WwpdCF1Fue",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "Highlight（我觉得重要）/"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "74_fxjPIln",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "Margin Note（我对这一段的理解）"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "N9vRE6Deu_",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "Bookmark（这一页值得回来）"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "ul0OksInPX",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "关键点不在 UI，而在"
+                    },
+                    {
+                      "insert": "抽象方式",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": "："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "2PdtNIJLdr",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "这些标注不是画在屏幕上的，而是"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "hqMusGqYDs",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "绑定到：页码 + 区域 + 语义类型",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "2jPsb4Jvy6",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "也就是说："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "BxvFYGgFx0",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "标注 ≠ 装饰"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "I23vDKVFaS",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "标注 = "
+                    },
+                    {
+                      "insert": "用户理解过程的结构化痕迹",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "A2dyfgOJQX",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h1",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "Phase 5 Feature Demo"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "2i3bIKOVGP",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "1. The Callout Block"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "IsTC3olgqP",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "💡 "
+                    },
+                    {
+                      "insert": "Information Callout",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "qgz7q1ApTF",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "This is a standard info box. In Notion, you can click the icon to change it or change the background color to turn it into a \"Warning\" (yellow) or \"Error\" (red) style."
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "kTDpwEpQqJ",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "2. The Code Block"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "gJ2oNPggAl",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "Python"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "yjsUpdate": null
+}

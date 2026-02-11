@@ -1,0 +1,323 @@
+{
+  "id": "d0f2b718-c100-4669-92c3-f1ef24fb1560",
+  "title": "",
+  "createdAt": 1770194563635,
+  "updatedAt": 1770606724512,
+  "snapshot": {
+    "type": "page",
+    "meta": {
+      "id": "d0f2b718-c100-4669-92c3-f1ef24fb1560",
+      "title": "",
+      "createDate": 1770194563665,
+      "tags": []
+    },
+    "blocks": {
+      "type": "block",
+      "id": "r2ueboEarV",
+      "flavour": "affine:page",
+      "version": 2,
+      "props": {
+        "title": {
+          "$blocksuite:internal:text$": true,
+          "delta": []
+        }
+      },
+      "children": [
+        {
+          "type": "block",
+          "id": "fF_tBGE81-",
+          "flavour": "affine:surface",
+          "version": 5,
+          "props": {
+            "elements": {}
+          },
+          "children": []
+        },
+        {
+          "type": "block",
+          "id": "1Q67WpW-TU",
+          "flavour": "affine:note",
+          "version": 1,
+          "props": {
+            "xywh": "[0, 0, 800, 92]",
+            "background": {
+              "dark": "#252525",
+              "light": "#ffffff"
+            },
+            "index": "a0",
+            "lockedBySelf": false,
+            "hidden": false,
+            "displayMode": "both",
+            "edgeless": {
+              "style": {
+                "borderRadius": 8,
+                "borderSize": 4,
+                "borderStyle": "none",
+                "shadowType": "--affine-note-shadow-box"
+              }
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "aPSQHeZEtH",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "关键点不在 UI，而在"
+                    },
+                    {
+                      "insert": "抽象方式",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": "："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "PEbKNAfj8N",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "这些标注不是画在屏幕上的，而是"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "OqEc4qg9Oz",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "绑定到：页码 + 区域 + 语义类型",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "Zoz1c3MeSX",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "也就是说："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "bI2-NI0-d_",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "标注 ≠ 装饰"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "pPqzxI2TNF",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "标注 = "
+                    },
+                    {
+                      "insert": "用户理解过程的结构化痕迹",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "_YG4X5gbjx",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h1",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "Phase 5 Feature Demo"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "2HxZ66fOTm",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "1. The Callout Block"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "akdzQTPGtg",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "💡 "
+                    },
+                    {
+                      "insert": "Information Callout",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "nFz-08QxsE",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "This is a standard info box. In Notion, you can click the icon to change it or change the background color to turn it into a \"Warning\" (yellow) or \"Error\" (red) style."
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "aojjT1XiBB",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "2. The Code Block"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "o9Gg4IpE27",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "Python"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "yjsUpdate": null
+}

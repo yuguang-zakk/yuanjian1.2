@@ -1,0 +1,656 @@
+{
+  "id": "3918634b-7b6c-4264-abda-a4c935069db9",
+  "title": "ljv",
+  "createdAt": 1770270943216,
+  "updatedAt": 1770606703308,
+  "snapshot": {
+    "type": "page",
+    "meta": {
+      "id": "3918634b-7b6c-4264-abda-a4c935069db9",
+      "title": "ljv",
+      "createDate": 1770270943265,
+      "tags": []
+    },
+    "blocks": {
+      "type": "block",
+      "id": "C-cT3tbutJ",
+      "flavour": "affine:page",
+      "version": 2,
+      "props": {
+        "title": {
+          "$blocksuite:internal:text$": true,
+          "delta": [
+            {
+              "insert": "ljv"
+            }
+          ]
+        }
+      },
+      "children": [
+        {
+          "type": "block",
+          "id": "IM3_XlPxgf",
+          "flavour": "affine:surface",
+          "version": 5,
+          "props": {
+            "elements": {}
+          },
+          "children": []
+        },
+        {
+          "type": "block",
+          "id": "3Ka_QYosYI",
+          "flavour": "affine:note",
+          "version": 1,
+          "props": {
+            "xywh": "[0, 0, 800, 92]",
+            "background": {
+              "dark": "#252525",
+              "light": "#ffffff"
+            },
+            "index": "a0",
+            "lockedBySelf": false,
+            "hidden": false,
+            "displayMode": "both",
+            "edgeless": {
+              "style": {
+                "borderRadius": 8,
+                "borderSize": 4,
+                "borderStyle": "none",
+                "shadowType": "--affine-note-shadow-box"
+              }
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "jD-vB52hix",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h1",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "一、你这个想法的本质是什么？（核心抽象）"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "M2mrxwZjRr",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "你要做的不是："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "sNOttSl_TC",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "一个 PDF 阅读器"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "cBsJI3x85t",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "一个 AI 笔记工具"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "9mMzFtPw2Y",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "一个 Notion + NotebookLM 的替代品"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "CgIswookAu",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "而是："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "Yd0cj1mpvS",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "这句话非常重要，因为它决定了你所有取舍："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "pxbQWl7WQ1",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "不是为了记笔记 → 而是为了理解"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "mCHZGQ6RIQ",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "一个“围绕【读懂一篇文章】而设计的系统”"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "uQIntf406a",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "第一等公民不是“页面” → 而是“文章结构”"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "JEdKOYjqEk",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "AI 不是聊天对象 → 而是"
+                    },
+                    {
+                      "insert": "流程设计者",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "ubPNlK_lvT",
+              "flavour": "affine:code",
+              "version": 1,
+              "props": {
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "graph TD\n    A[Start: Project Proposal] --> B{Initial Review}\n    B -- Approved --> C[Detailed Planning]\n    B -- Rejected --> D[Archive/Feedback]\n    \n    C --> E{Budget Check}\n    E -- Within Limit --> F[Execution Phase]\n    E -- Over Budget --> G[Adjust Scope]\n    \n    G --> C\n    F --> H[Project Completion]\n    H --> I((End))\n    \n    style A fill:#f9f,stroke:#333,stroke-width:2px\n    style I fill:#bbf,stroke:#333,stroke-width:2px\n"
+                    }
+                  ]
+                },
+                "language": null,
+                "wrap": false,
+                "caption": ""
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "URpn5Zm5qw",
+              "flavour": "affine:divider",
+              "version": 1,
+              "props": {},
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "7WIZvh9jqe",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h1",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "二、整个想法是如何一步步被构造出来的？"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "5oIxeMglPT",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "可以拆成 "
+                    },
+                    {
+                      "insert": "四层结构",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": "，每一层都建立在前一层之上。"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "Orkg7ZVPWq",
+              "flavour": "affine:divider",
+              "version": 1,
+              "props": {},
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "SJrfB9UMT4",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h2",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "第一层：阅读载体层（基础设施）"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "ZpTq8BWf3o",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": " 步骤分析",
+                      "attributes": {
+                        "link": "https://www.notion.so/2e0ec948734c8015a384ed48c79bb34a?pvs=21"
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "cGRtRcN3bW",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "h3",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "你最底层解决的问题是："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "iwpezd7YDR",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "quote",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "“我如何在 Mac 上顺滑地读一篇 PDF / 文档？”"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "o7Y6QR3rCj",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "这一层你已经做了非常清晰的决策："
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "Nd1NSniNly",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "做 "
+                    },
+                    {
+                      "insert": "Mac 原生 App",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "-UbCrh0Z_d",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "自己掌控 PDF Viewer（基于系统能力）"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "7S-VCRuwZd",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "像 Preview 一样轻、快、稳"
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "XRh-eafgUm",
+              "flavour": "affine:list",
+              "version": 1,
+              "props": {
+                "type": "bulleted",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "支持： "
+                    }
+                  ]
+                },
+                "checked": false,
+                "collapsed": false,
+                "order": null
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "S4eKy2d560",
+                  "flavour": "affine:list",
+                  "version": 1,
+                  "props": {
+                    "type": "bulleted",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "打开文件"
+                        }
+                      ]
+                    },
+                    "checked": false,
+                    "collapsed": false,
+                    "order": null
+                  },
+                  "children": []
+                },
+                {
+                  "type": "block",
+                  "id": "1tnayT6_MZ",
+                  "flavour": "affine:list",
+                  "version": 1,
+                  "props": {
+                    "type": "bulleted",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "缩放 / 滚动"
+                        }
+                      ]
+                    },
+                    "checked": false,
+                    "collapsed": false,
+                    "order": null
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "id": "bpAHwAE6zr",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "👉 "
+                    },
+                    {
+                      "insert": "这一层的意义不是功能，而是“控制权”",
+                      "attributes": {
+                        "bold": true
+                      }
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "snjYmgtZQx",
+              "flavour": "affine:paragraph",
+              "version": 1,
+              "props": {
+                "type": "text",
+                "text": {
+                  "$blocksuite:internal:text$": true,
+                  "delta": [
+                    {
+                      "insert": "你只有掌控了阅读现场，后面的 AI 才有用武之地。"
+                    }
+                  ]
+                },
+                "collapsed": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "yjsUpdate": null
+}

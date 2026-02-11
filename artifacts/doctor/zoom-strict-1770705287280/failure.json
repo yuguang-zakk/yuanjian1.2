@@ -1,0 +1,19 @@
+{
+  "scenario": "zoom",
+  "message": "DOCTOR zoom: failed Error: Viewport jumped pages after gesture zoom (before=46, after=3)",
+  "traceSet": "default",
+  "traceName": null,
+  "failedAssertionId": "before",
+  "timestamp": "2026-02-10T06:34:47.281Z",
+  "results": [
+    {
+      "scenario": "zoom",
+      "ok": false,
+      "durationMs": 14264,
+      "warnings": [
+        "console errors: 1"
+      ],
+      "marker": "DOCTOR zoom: failed Error: Viewport jumped pages after gesture zoom (before=46, after=3)"
+    }
+  ]
+}

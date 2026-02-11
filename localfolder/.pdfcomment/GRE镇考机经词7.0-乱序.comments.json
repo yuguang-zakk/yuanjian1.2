@@ -1,0 +1,202 @@
+{
+  "pdfPath": "/Users/zakk/Documents/yunjian/pdfviewer/localfolder/GRE镇考机经词7.0-乱序.pdf",
+  "updatedAt": 1770136911372,
+  "comments": [
+    {
+      "id": "1769920027478-079ck8hze",
+      "pageNumber": 2,
+      "rects": [
+        {
+          "x": 275.78125,
+          "y": 323.96875,
+          "width": 0.0078125,
+          "height": 12
+        },
+        {
+          "x": 275.5625,
+          "y": 323.96875,
+          "width": 115.4337158203125,
+          "height": 12
+        }
+      ],
+      "text": "",
+      "selectedText": "小时的课程，全部作为福",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "zu61V1BQww",
+          "title": "",
+          "createDate": 1769920055681,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "VT0K_2nGQm",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "wDbn3xc65i",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "JKviQwdFCx",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0,0,498,92]",
+                "background": "--affine-note-background-white",
+                "index": "a0",
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "wTmgiMUMOQ",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    }
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1769920027478,
+      "updatedAt": 1769920056674
+    },
+    {
+      "id": "1769973979868-gnet53ns5",
+      "pageNumber": 6,
+      "rects": [
+        {
+          "x": 158.83784317632455,
+          "y": 500.2261789338465,
+          "width": 37.340928686549205,
+          "height": 11.413470204611004
+        }
+      ],
+      "text": "",
+      "selectedText": "ld than a",
+      "snapshot": {
+        "type": "page",
+        "meta": {
+          "id": "meGiOog5E6",
+          "title": "",
+          "createDate": 1769973985135,
+          "tags": []
+        },
+        "blocks": {
+          "type": "block",
+          "id": "tZ_E_EgfDH",
+          "flavour": "affine:page",
+          "version": 2,
+          "props": {
+            "title": {
+              "$blocksuite:internal:text$": true,
+              "delta": []
+            }
+          },
+          "children": [
+            {
+              "type": "block",
+              "id": "cq97QsKA9x",
+              "flavour": "affine:surface",
+              "version": 5,
+              "props": {
+                "elements": {}
+              },
+              "children": []
+            },
+            {
+              "type": "block",
+              "id": "36sIiSH3Gy",
+              "flavour": "affine:note",
+              "version": 1,
+              "props": {
+                "xywh": "[0,0,498,92]",
+                "background": "--affine-note-background-white",
+                "index": "a0",
+                "hidden": false,
+                "displayMode": "both",
+                "edgeless": {
+                  "style": {
+                    "borderRadius": 8,
+                    "borderSize": 4,
+                    "borderStyle": "none",
+                    "shadowType": "--affine-note-shadow-box"
+                  }
+                }
+              },
+              "children": [
+                {
+                  "type": "block",
+                  "id": "BVFe_z2jsw",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": [
+                        {
+                          "insert": "m"
+                        }
+                      ]
+                    }
+                  },
+                  "children": []
+                },
+                {
+                  "type": "block",
+                  "id": "52Kg2ycdmx",
+                  "flavour": "affine:paragraph",
+                  "version": 1,
+                  "props": {
+                    "type": "text",
+                    "text": {
+                      "$blocksuite:internal:text$": true,
+                      "delta": []
+                    }
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": 1769973979868,
+      "updatedAt": 1769973986099
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "ok": true,
+    "warnings": []
+  },
+  "report": {
+    "version": "1.0.0",
+    "pid": 62214,
+    "startedAt": 1770714267010,
+    "readyAt": 1770714274819,
+    "security": {
+      "webSecurity": true,
+      "allowRunningInsecureContent": false,
+      "contextIsolation": true,
+      "sandbox": false
+    },
+    "renderer": {
+      "console": [
+        {
+          "level": "info",
+          "message": "[vite] connecting...",
+          "source": "http://127.0.0.1:5173/@vite/client",
+          "line": 495,
+          "timestamp": 1770714268210
+        },
+        {
+          "level": "info",
+          "message": "[vite] connected.",
+          "source": "http://127.0.0.1:5173/@vite/client",
+          "line": 618,
+          "timestamp": 1770714268488
+        },
+        {
+          "level": "info",
+          "message": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+          "source": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-USY3PKNG.js?v=dacfab4b",
+          "line": 21551,
+          "timestamp": 1770714273909
+        },
+        {
+          "level": "warn",
+          "message": "Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.",
+          "source": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-N6WZ6EWO.js?v=dacfab4b",
+          "line": 23,
+          "timestamp": 1770714274096
+        },
+        {
+          "level": "warn",
+          "message": "%cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, consult\nhttps://electronjs.org/docs/tutorial/security.\nThis warning will not show up\nonce the app is packaged.",
+          "source": "node:electron/js2c/renderer_init",
+          "line": 2,
+          "timestamp": 1770714274836
+        },
+        {
+          "level": "info",
+          "message": "DOCTOR zoom-trace-replay: ok {\"traces\":[{\"name\":\"slow-pinch-in-out\",\"ok\":true,\"failure\":null,\"metrics\":{\"firstExposedDriftPx\":0,\"correctionAmplitudePx\":0,\"correctionSettleMs\":17.399999976158142,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":17.399999976158142,\"peakGeometryMismatchPx\":0.0028125000000045475,\"evaluatedSamples\":24,\"inputAuthority\":\"wheel\",\"absoluteScaleDelta\":0.020999999999999908,\"wheelPackets\":11,\"gesturePackets\":0,\"suppressedWheelPackets\":0,\"suppressedGesturePackets\":0}},{\"name\":\"rapid-direction-switch\",\"ok\":true,\"failure\":null,\"metrics\":{\"firstExposedDriftPx\":0,\"correctionAmplitudePx\":0,\"correctionSettleMs\":19.299999982118607,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":19.299999982118607,\"peakGeometryMismatchPx\":0.0028125000000045475,\"evaluatedSamples\":24,\"inputAuthority\":\"wheel\",\"absoluteScaleDelta\":0,\"wheelPackets\":10,\"gesturePackets\":0,\"suppressedWheelPackets\":0,\"suppressedGesturePackets\":0}},{\"name\":\"pause-near-debounce-boundary\",\"ok\":true,\"failure\":null,\"metrics\":{\"firstExposedDriftPx\":0,\"correctionAmplitudePx\":0,\"correctionSettleMs\":18.399999976158142,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":18.399999976158142,\"peakGeometryMismatchPx\":0.005250000000046384,\"evaluatedSamples\":22,\"inputAuthority\":\"wheel\",\"absoluteScaleDelta\":0.0385000000000002,\"wheelPackets\":8,\"gesturePackets\":0,\"suppressedWheelPackets\":0,\"suppressedGesturePackets\":0}},{\"name\":\"mixed-wheel-first-gesture-dominant\",\"ok\":true,\"failure\":null,\"metrics\":{\"firstExposedDriftPx\":0,\"correctionAmplitudePx\":0,\"correctionSettleMs\":18.299999982118607,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":18.299999982118607,\"peakGeometryMismatchPx\":0.00687500000003638,\"evaluatedSamples\":22,\"inputAuthority\":\"gesture\",\"absoluteScaleDelta\":0.2910999999999999,\"wheelPackets\":4,\"gesturePackets\":4,\"suppressedWheelPackets\":2,\"suppressedGesturePackets\":0}},{\"name\":\"mixed-gesture-first-wheel-noise\",\"ok\":true,\"failure\":null,\"metrics\":{\"firstExposedDriftPx\":0,\"correctionAmplitudePx\":0,\"correctionSettleMs\":17.700000017881393,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":17.700000017881393,\"peakGeometryMismatchPx\":0.0078125,\"evaluatedSamples\":24,\"inputAuthority\":\"gesture\",\"absoluteScaleDelta\":0.2836000000000001,\"wheelPackets\":3,\"gesturePackets\":4,\"suppressedWheelPackets\":3,\"suppressedGesturePackets\":0}},{\"name\":\"mixed-alternating-boundary-noise\",\"ok\":true,\"failure\":null,\"metrics\":{\"firstExposedDriftPx\":0,\"correctionAmplitudePx\":0,\"correctionSettleMs\":17.5,\"firstExposedTransformScaleDelta\":0,\"firstExposedTransformTranslatePx\":0,\"transformSettleMs\":17.5,\"peakGeometryMismatchPx\":0.00968749999992724,\"evaluatedSamples\":24,\"inputAuthority\":\"gesture\",\"absoluteScaleDelta\":0.24949999999999983,\"wheelPackets\":4,\"gesturePackets\":5,\"suppressedWheelPackets\":3,\"suppressedGesturePackets\":0}}]}",
+          "source": "http://127.0.0.1:5173/src/components/PDFViewer/debug/useZoomDoctor.ts",
+          "line": 1596,
+          "timestamp": 1770714283014
+        }
+      ],
+      "events": [],
+      "network": []
+    },
+    "main": {
+      "events": []
+    }
+  }
+}

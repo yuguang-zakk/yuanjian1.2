@@ -1,0 +1,84 @@
+{
+  "version": "1.0.0",
+  "pid": 63484,
+  "startedAt": 1770705617486,
+  "readyAt": 1770705625677,
+  "security": {
+    "webSecurity": true,
+    "allowRunningInsecureContent": false,
+    "contextIsolation": true,
+    "sandbox": false
+  },
+  "renderer": {
+    "console": [
+      {
+        "level": "info",
+        "message": "[vite] connecting...",
+        "source": "http://127.0.0.1:5174/@vite/client",
+        "line": 495,
+        "timestamp": 1770705618673
+      },
+      {
+        "level": "info",
+        "message": "[vite] connected.",
+        "source": "http://127.0.0.1:5174/@vite/client",
+        "line": 618,
+        "timestamp": 1770705618696
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+        "source": "http://127.0.0.1:5174/node_modules/.vite/deps/chunk-USY3PKNG.js?v=dacfab4b",
+        "line": 21551,
+        "timestamp": 1770705625220
+      },
+      {
+        "level": "warn",
+        "message": "Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.",
+        "source": "http://127.0.0.1:5174/node_modules/.vite/deps/chunk-N6WZ6EWO.js?v=dacfab4b",
+        "line": 23,
+        "timestamp": 1770705625400
+      },
+      {
+        "level": "warn",
+        "message": "%cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, consult\nhttps://electronjs.org/docs/tutorial/security.\nThis warning will not show up\nonce the app is packaged.",
+        "source": "node:electron/js2c/renderer_init",
+        "line": 2,
+        "timestamp": 1770705625680
+      },
+      {
+        "level": "info",
+        "message": "Warning: Popup annotation has a missing or invalid parent annotation.",
+        "source": "http://127.0.0.1:5174/node_modules/pdfjs-dist/build/pdf.worker.min.js",
+        "line": 22,
+        "timestamp": 1770705626747
+      },
+      {
+        "level": "info",
+        "message": "Warning: Popup annotation has a missing or invalid parent annotation.",
+        "source": "http://127.0.0.1:5174/node_modules/pdfjs-dist/build/pdf.worker.min.js",
+        "line": 22,
+        "timestamp": 1770705626747
+      },
+      {
+        "level": "warn",
+        "message": "[CanvasPool] All canvases in use (109/109), creating temporary canvas",
+        "source": "http://127.0.0.1:5174/src/lib/tiles/CanvasPool.ts",
+        "line": 75,
+        "timestamp": 1770705628116
+      },
+      {
+        "level": "error",
+        "message": "DOCTOR zoom-continuous: failed Error: mid-stream commit: viewport jumped pages (before=46, after=3)",
+        "source": "http://127.0.0.1:5174/src/components/PDFViewer/index.tsx",
+        "line": 4080,
+        "timestamp": 1770705631698
+      }
+    ],
+    "events": [],
+    "network": []
+  },
+  "main": {
+    "events": []
+  }
+}

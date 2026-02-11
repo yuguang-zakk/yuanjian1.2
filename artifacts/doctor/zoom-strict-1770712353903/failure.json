@@ -1,0 +1,9 @@
+{
+  "scenario": "zoom",
+  "message": "Timed out waiting for debug server\n---\nvite v5.4.21 building SSR bundle for development...\ntransforming...\n✓ 14 modules transformed.\nrendering chunks...\nout/main/index.js  99.31 kB\n✓ built in 339ms\n\nbuild the electron main process successfully\n\n-----\n\nvite v5.4.21 building SSR bundle for development...\ntransforming...\n✓ 1 modules transformed.\nrendering chunks...\nout/preload/index.js  5.54 kB\n✓ built in 16ms\n\nbuild the electron preload files successfully\n\n-----\n\ndev server running for the electron renderer process at:\n\n  ➜  Local:   http://127.0.0.1:5173/\n\nstart electron app...\n\n[46044:0210/163107.131611:ERROR:node_bindings.cc(368)] Most NODE_OPTIONs are not supported in packaged apps. See documentation for more details.\n[46041:0210/163108.109555:ERROR:service_worker_storage.cc(2016)] Failed to delete the database: Database IO error\nLit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.\n[file:read] path: /Users/zakk/Documents/yunjian/pdfviewer/localfolder/prml-web-sol-2009-09-08.pdf bytes: 1405608\n[file:read] path: /Users/zakk/Documents/yunjian/pdfviewer/localfolder/prml-web-sol-2009-09-08.pdf bytes: 1405608\n",
+  "traceSet": "default",
+  "traceName": null,
+  "failedAssertionId": null,
+  "timestamp": "2026-02-10T08:32:33.904Z",
+  "results": []
+}
